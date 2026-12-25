@@ -1,0 +1,91 @@
+{
+  "project": "cn-calendar",
+  "repository": "https://github.com/shanezchang/cn-calendar",
+  "pages_base_url": "https://shanezchang.github.io/cn-calendar",
+  "statutory_years": [
+    2025,
+    2026,
+    2027
+  ],
+  "astronomical_years": [
+    2025,
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "sources": {
+    "statutory": [
+      {
+        "year": 2025,
+        "document_number": "国办发明电〔2024〕12号",
+        "published_date": "2024-11-12",
+        "source_url": "https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm"
+      },
+      {
+        "year": 2026,
+        "document_number": "国办发明电〔2025〕7号",
+        "published_date": "2025-11-04",
+        "source_url": "https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm"
+      },
+      {
+        "year": 2027,
+        "document_number": "国办发明电〔2026〕10号",
+        "published_date": "2026-11-05",
+        "source_url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm"
+      }
+    ],
+    "astronomical": "Hong Kong Observatory Gregorian-Lunar Calendar Conversion Tables (https://www.hko.gov.hk)"
+  },
+  "feeds": [
+    {
+      "file": "all.ics",
+      "url": "https://shanezchang.github.io/cn-calendar/all.ics",
+      "label": "Unified (Zero-Duplication)",
+      "cal_name": "中国日历（节假日·农历·节气）",
+      "description": "China official statutory holidays & makeup workdays (gov.cn), traditional lunar festivals, and 24 solar terms (HKO), deduplicated.",
+      "event_count": 228
+    },
+    {
+      "file": "holidays.ics",
+      "url": "https://shanezchang.github.io/cn-calendar/holidays.ics",
+      "label": "Statutory Holidays & Workdays",
+      "cal_name": "中国法定节假日与调休",
+      "description": "China statutory public holidays and makeup workdays from State Council official notices (www.gov.cn).",
+      "event_count": 36
+    },
+    {
+      "file": "rest.ics",
+      "url": "https://shanezchang.github.io/cn-calendar/rest.ics",
+      "label": "Statutory Holidays Only",
+      "cal_name": "中国法定节假日（休）",
+      "description": "China statutory public holidays only (for color-coded rest calendar).",
+      "event_count": 20
+    },
+    {
+      "file": "work.ics",
+      "url": "https://shanezchang.github.io/cn-calendar/work.ics",
+      "label": "Makeup Workdays Only",
+      "cal_name": "中国调休补班（班）",
+      "description": "China statutory makeup workdays only (for color-coded workday alert calendar).",
+      "event_count": 16
+    },
+    {
+      "file": "festivals.ics",
+      "url": "https://shanezchang.github.io/cn-calendar/festivals.ics",
+      "label": "Traditional Lunar Festivals",
+      "cal_name": "中国传统农历节日",
+      "description": "Canonical Chinese traditional lunar festivals derived from Hong Kong Observatory tables (UTC+8).",
+      "event_count": 54
+    },
+    {
+      "file": "solar-terms.ics",
+      "url": "https://shanezchang.github.io/cn-calendar/solar-terms.ics",
+      "label": "24 Solar Terms",
+      "cal_name": "中国二十四节气",
+      "description": "All 24 Chinese solar terms derived from Hong Kong Observatory official astronomical tables (UTC+8).",
+      "event_count": 144
+    }
+  ]
+}

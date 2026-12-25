@@ -1,0 +1,154 @@
+"""Strict RFC 5545, astronomical accuracy, and zero-duplication verification tests for cn-calendar."""
+
+from __future__ import annotations
+
+import datetime as dt
+import re
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+import build  # noqa: E402
+
+
+def parse_ics_events(raw_bytes: bytes) -> list[dict[str, str]]:
+    text = raw_bytes.decode("utf-8")
+    # Every line ending must be CRLF per RFC 5545.
+    if "\n" in text.replace("\r\n", ""):
+        raise AssertionError("ICS file contains bare LF line endings (must be CRLF).")
+    for idx, line in enumerate(text.split("\r\n"), start=1):
+        if len(line.encode("utf-8")) > 75:
+            raise AssertionError(f"Line {idx} exceeds RFC 5545 75-octet limit: {line!r}")
+
+    unfolded = text.replace("\r\n ", "")
+    events: list[dict[str, str]] = []
+    cur: dict[str, str] | None = None
+    for line in unfolded.split("\r\n"):
+        if line == "BEGIN:VEVENT":
+            cur = {}
+        elif line == "END:VEVENT":
+            assert cur is not None
+            events.append(cur)
+            cur = None
+        elif cur is not None and ":" in line:
+            k, v = line.split(":", 1)
+            cur[k] = v
+    return events
+
+
+class TestCnCalendar(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.manifest = build.build_all()
+
+    def test_all_ics_strict_rfc5545_and_no_cn_timezone_header(self) -> None:
+        for feed in self.manifest["feeds"]:
+            path = build.DOCS_DIR / feed["file"]
+            raw = path.read_bytes()
+            text = raw.decode("utf-8")
+            self.assertNotIn("X-WR-TIMEZONE", text)
+            self.assertNotIn("Asia/Shanghai", text)
+
+            events = parse_ics_events(raw)
+            self.assertEqual(len(events), feed["event_count"])
+            uids = set()
+            for ev in events:
+                self.assertIn("UID", ev)
+                self.assertNotIn(ev["UID"], uids)
+                uids.add(ev["UID"])
+                self.assertEqual(ev.get("TRANSP"), "TRANSPARENT")
+                start = dt.datetime.strptime(ev["DTSTART;VALUE=DATE"], "%Y%m%d").date()
+                end = dt.datetime.strptime(ev["DTEND;VALUE=DATE"], "%Y%m%d").date()
+                self.assertGreater(end, start, f"0-day or inverted event in {feed['file']}: {ev}")
+
+    def test_24_solar_terms_every_year(self) -> None:
+        events = parse_ics_events((build.DOCS_DIR / "solar-terms.ics").read_bytes())
+        by_year: dict[int, list[str]] = {}
+        for ev in events:
+            y = int(ev["DTSTART;VALUE=DATE"][:4])
+            by_year.setdefault(y, []).append(ev["SUMMARY"])
+
+        expected_terms = set(build.TERM_SLUGS.keys())
+        self.assertEqual(len(expected_terms), 24)
+        for y in range(2025, 2031):
+            self.assertEqual(len(by_year.get(y, [])), 24, f"Year {y} should have exactly 24 solar terms")
+            self.assertEqual(set(by_year[y]), expected_terms)
+
+    def test_lunar_festivals_no_leap_duplication_and_exact_dates(self) -> None:
+        events = parse_ics_events((build.DOCS_DIR / "festivals.ics").read_bytes())
+        pairs = {(ev["DTSTART;VALUE=DATE"], ev["SUMMARY"]) for ev in events}
+
+        # Verified against Hong Kong Observatory tables (2025 leap 6th month, 2026, 2027)
+        self.assertIn(("20250107", "腊八节"), pairs)
+        self.assertIn(("20250128", "除夕"), pairs)
+        self.assertIn(("20250129", "春节（初一）"), pairs)
+        self.assertIn(("20260126", "腊八节"), pairs)
+        self.assertIn(("20260216", "除夕"), pairs)
+        self.assertIn(("20260217", "春节（初一）"), pairs)
+        self.assertIn(("20270115", "腊八节"), pairs)
+        self.assertIn(("20270205", "除夕"), pairs)
+        self.assertIn(("20270206", "春节（初一）"), pairs)
+        self.assertIn(("20270609", "端午节"), pairs)
+        self.assertIn(("20270915", "中秋节"), pairs)
+
+        # 冬至 must never be duplicated in festivals.ics
+        self.assertFalse(any(ev["SUMMARY"] == "冬至" for ev in events))
+
+        # Every year 2025-2030 must have at most 1 of each non-Laba festival
+        by_year_name: dict[tuple[int, str], int] = {}
+        for ev in events:
+            key = (int(ev["DTSTART;VALUE=DATE"][:4]), ev["SUMMARY"])
+            by_year_name[key] = by_year_name.get(key, 0) + 1
+        for (y, name), count in by_year_name.items():
+            if name != "腊八节":
+                self.assertEqual(count, 1, f"Unexpected count {count} for {y} {name}")
+
+    def test_unified_zero_duplication_rules_2027(self) -> None:
+        events = parse_ics_events((build.DOCS_DIR / "all.ics").read_bytes())
+        ev_2027 = [ev for ev in events if ev["DTSTART;VALUE=DATE"].startswith("2027")]
+        by_date: dict[str, list[str]] = {}
+        for ev in ev_2027:
+            by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
+
+        # 端午 & 中秋 must NOT duplicate statutory holidays
+        self.assertEqual(by_date["20270609"], ["端午节（休）"])
+        self.assertEqual(by_date["20270915"], ["中秋节（休）"])
+
+        # 冬至 must appear strictly once
+        self.assertEqual(by_date["20271222"], ["冬至"])
+
+        # Long-holiday anchors kept explicitly
+        self.assertEqual(sorted(by_date["20270205"]), sorted(["春节（休）", "除夕"]))
+        self.assertEqual(by_date["20270206"], ["春节（初一）"])
+        self.assertEqual(by_date["20270405"], ["清明（节气）"])
+        self.assertEqual(by_date["20270403"], ["清明节（休）"])
+
+        # Exact 5 makeup workdays in 2027 per 国办发明电〔2026〕10号
+        work_2027 = [ev for ev in ev_2027 if ev["SUMMARY"].endswith("（班）")]
+        self.assertEqual(
+            sorted(ev["DTSTART;VALUE=DATE"] for ev in work_2027),
+            ["20270131", "20270214", "20270508", "20270926", "20271009"],
+        )
+
+    def test_unified_zero_duplication_rules_2026(self) -> None:
+        events = parse_ics_events((build.DOCS_DIR / "all.ics").read_bytes())
+        ev_2026 = [ev for ev in events if ev["DTSTART;VALUE=DATE"].startswith("2026")]
+        by_date: dict[str, list[str]] = {}
+        for ev in ev_2026:
+            by_date.setdefault(ev["DTSTART;VALUE=DATE"], []).append(ev["SUMMARY"])
+
+        # 2026 端午 (6/19) & 中秋 (9/25) deduplicated against statutory rest bars
+        self.assertEqual(by_date["20260619"], ["端午节（休）"])
+        self.assertEqual(by_date["20260925"], ["中秋节（休）"])
+        # 2026 清明 solar term (4/5) anchored inside 4/4..4/6 清明节（休）
+        self.assertEqual(by_date["20260405"], ["清明（节气）"])
+        # 2026 除夕 (2/16) & 春节（初一） (2/17) anchored inside 2/15..2/23 春节（休）
+        self.assertEqual(by_date["20260216"], ["除夕"])
+        self.assertEqual(by_date["20260217"], ["春节（初一）"])
+
+
+if __name__ == "__main__":
+    unittest.main()

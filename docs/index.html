@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cn-calendar — Official Chinese Calendar ICS Feeds</title>
+  <style>
+    :root {
+      --bg: #faf9f6;
+      --surface: #ffffff;
+      --ink: #161616;
+      --muted: #5c5a55;
+      --line: #e4e1d8;
+      --accent: #b83227;
+      --accent-soft: #fdf2f0;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121211;
+        --surface: #1b1b19;
+        --ink: #f2f0ea;
+        --muted: #a19e95;
+        --line: #2d2c28;
+        --accent: #e06256;
+        --accent-soft: #2c1b19;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 56px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 650;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 68ch;
+    }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 16px;
+      font-size: 13px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .meta strong { color: var(--ink); }
+    h2 {
+      font-size: 15px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 36px 0 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+    }
+    tr:last-child td { border-bottom: none; }
+    th {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .num {
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .feed-title { font-weight: 600; }
+    .feed-sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 6px;
+      vertical-align: 1px;
+    }
+    .url-cell code {
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    .act-cell { text-align: right; white-space: nowrap; }
+    .copy-btn {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 550;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: border-color 140ms ease-out, transform 120ms ease-out;
+    }
+    .copy-btn:hover { border-color: var(--ink); }
+    .copy-btn:active { transform: scale(0.97); }
+    .copy-btn.copied { border-color: var(--accent); color: var(--accent); }
+    ul { padding-left: 18px; margin: 0; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--ink); text-underline-offset: 3px; }
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .copy-btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>cn-calendar</h1>
+      <p class="lead">
+        RFC 5545 Chinese calendar ICS feeds generated exclusively from primary government and astronomical sources:
+        statutory holidays &amp; makeup workdays, traditional lunar festivals, and 24 solar terms — with zero duplication.
+      </p>
+      <div class="meta">
+        <span>Statutory notices: <strong>2025–2027</strong> (gov.cn)</span>
+        <span>Lunar &amp; Solar Terms: <strong>2025–2030</strong> (HKO)</span>
+        <span>Format: <strong>Floating VALUE=DATE</strong> (timezone-agnostic)</span>
+      </div>
+    </header>
+
+    <h2>Subscription Feeds</h2>
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th>Feed</th>
+            <th class="num">Events</th>
+            <th>ICS URL</th>
+            <th class="act-cell">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+        <tr>
+          <td>
+            <div class="feed-title">Unified (Zero-Duplication) <span class="badge">Recommended</span></div>
+            <div class="feed-sub">中国日历（节假日·农历·节气）</div>
+          </td>
+          <td class="num">228</td>
+          <td class="url-cell">
+            <code>https://shanezchang.github.io/cn-calendar/all.ics</code>
+          </td>
+          <td class="act-cell">
+            <button type="button" class="copy-btn" data-url="https://shanezchang.github.io/cn-calendar/all.ics">Copy URL</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="feed-title">Statutory Holidays &amp; Workdays </div>
+            <div class="feed-sub">中国法定节假日与调休</div>
+          </td>
+          <td class="num">36</td>
+          <td class="url-cell">
+            <code>https://shanezchang.github.io/cn-calendar/holidays.ics</code>
+          </td>
+          <td class="act-cell">
+            <button type="button" class="copy-btn" data-url="https://shanezchang.github.io/cn-calendar/holidays.ics">Copy URL</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="feed-title">Statutory Holidays Only </div>
+            <div class="feed-sub">中国法定节假日（休）</div>
+          </td>
+          <td class="num">20</td>
+          <td class="url-cell">
+            <code>https://shanezchang.github.io/cn-calendar/rest.ics</code>
+          </td>
+          <td class="act-cell">
+            <button type="button" class="copy-btn" data-url="https://shanezchang.github.io/cn-calendar/rest.ics">Copy URL</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="feed-title">Makeup Workdays Only </div>
+            <div class="feed-sub">中国调休补班（班）</div>
+          </td>
+          <td class="num">16</td>
+          <td class="url-cell">
+            <code>https://shanezchang.github.io/cn-calendar/work.ics</code>
+          </td>
+          <td class="act-cell">
+            <button type="button" class="copy-btn" data-url="https://shanezchang.github.io/cn-calendar/work.ics">Copy URL</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="feed-title">Traditional Lunar Festivals </div>
+            <div class="feed-sub">中国传统农历节日</div>
+          </td>
+          <td class="num">54</td>
+          <td class="url-cell">
+            <code>https://shanezchang.github.io/cn-calendar/festivals.ics</code>
+          </td>
+          <td class="act-cell">
+            <button type="button" class="copy-btn" data-url="https://shanezchang.github.io/cn-calendar/festivals.ics">Copy URL</button>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <div class="feed-title">24 Solar Terms </div>
+            <div class="feed-sub">中国二十四节气</div>
+          </td>
+          <td class="num">144</td>
+          <td class="url-cell">
+            <code>https://shanezchang.github.io/cn-calendar/solar-terms.ics</code>
+          </td>
+          <td class="act-cell">
+            <button type="button" class="copy-btn" data-url="https://shanezchang.github.io/cn-calendar/solar-terms.ics">Copy URL</button>
+          </td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>How to Subscribe</h2>
+    <ul>
+      <li><strong>Google Calendar</strong>: Settings → Add calendar → <em>From URL</em> → paste the copied <code>.ics</code> URL.</li>
+      <li><strong>Apple Calendar (iOS / macOS)</strong>: New Calendar Subscription → paste URL.</li>
+      <li><strong>Color-coding tip</strong>: Subscribe to <code>rest.ics</code> (green) + <code>work.ics</code> (red) + <code>festivals.ics</code> + <code>solar-terms.ics</code> separately, or subscribe to <code>all.ics</code> for one clean zero-duplication layer.</li>
+    </ul>
+
+    <h2>Official Data Provenance</h2>
+    <ul>
+      <li><strong>2025</strong> · <a href="https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm" target="_blank" rel="noopener noreferrer">国办发明电〔2024〕12号</a> (published 2024-11-12)</li><li><strong>2026</strong> · <a href="https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm" target="_blank" rel="noopener noreferrer">国办发明电〔2025〕7号</a> (published 2025-11-04)</li><li><strong>2027</strong> · <a href="https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm" target="_blank" rel="noopener noreferrer">国办发明电〔2026〕10号</a> (published 2026-11-05)</li>
+      <li><strong>Astronomical Tables (2025–2030)</strong> · <a href="https://www.hko.gov.hk/en/gts/time/calendar/index_files/tindex_e.htm" target="_blank" rel="noopener noreferrer">Hong Kong Observatory Gregorian-Lunar Conversion Tables</a> (UTC+8, GB/T 33661 aligned)</li>
+    </ul>
+
+    <footer>
+      <span>Maintained by <a href="https://github.com/shanezchang">Shane Chang</a> · MIT License</span>
+      <span><a href="https://github.com/shanezchang/cn-calendar">Source on GitHub</a> · <a href="manifest.json">manifest.json</a></span>
+    </footer>
+  </main>
+  <script>
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const url = btn.getAttribute('data-url');
+        try {
+          await navigator.clipboard.writeText(url);
+          btn.textContent = 'Copied';
+          btn.classList.add('copied');
+          setTimeout(() => {
+            btn.textContent = 'Copy URL';
+            btn.classList.remove('copied');
+          }, 1500);
+        } catch {
+          window.prompt('Copy ICS URL:', url);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

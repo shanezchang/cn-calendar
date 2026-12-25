@@ -1,0 +1,243 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shane Chang//cn-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国调休补班（班）
+X-WR-CALDESC:China statutory makeup workdays only (for color-coded workday 
+ alert calendar).
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cn-cal-work-2025-spring-festival-20250126@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250126
+DTEND;VALUE=DATE:20250127
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n1月28日（农历除夕、周二）至2
+ 月4日（农历正月初七、周二）放假调休，共8天。1月26日
+ （周日）、2月8日（周六）上班。\n依据：国务院办公厅 
+ 国办发明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202411/content_6986383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-spring-festival-20250208@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n1月28日（农历除夕、周二）至2
+ 月4日（农历正月初七、周二）放假调休，共8天。1月26日
+ （周日）、2月8日（周六）上班。\n依据：国务院办公厅 
+ 国办发明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202411/content_6986383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-labor-day-20250427@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:劳动节（班）
+DESCRIPTION:劳动节调休补班。\n5月1日（周四）至5日（周一
+ ）放假调休，共5天。4月27日（周日）上班。\n依据：国
+ 务院办公厅 国办发明电〔2024〕12号\n原文：https://www.gov.c
+ n/zhengce/zhengceku/202411/content_6986383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-national-and-mid-autumn-20250928@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:国庆节、中秋节（班）
+DESCRIPTION:国庆节、中秋节调休补班。\n10月1日（周三）至8
+ 日（周三）放假调休，共8天。9月28日（周日）、10月11日
+ （周六）上班。\n依据：国务院办公厅 国办发明电〔2024
+ 〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_698
+ 6383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-national-and-mid-autumn-20251011@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:国庆节、中秋节（班）
+DESCRIPTION:国庆节、中秋节调休补班。\n10月1日（周三）至8
+ 日（周三）放假调休，共8天。9月28日（周日）、10月11日
+ （周六）上班。\n依据：国务院办公厅 国办发明电〔2024
+ 〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_698
+ 6383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-new-year-20260104@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:元旦（班）
+DESCRIPTION:元旦调休补班。\n1月1日（周四）至3日（周六）
+ 放假调休，共3天。1月4日（周日）上班。\n依据：国务院
+ 办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
+ ce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-spring-festival-20260214@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月15日（农历腊月二十八、周
+ 日）至23日（农历正月初七、周一）放假调休，共9天。2
+ 月14日（周六）、2月28日（周六）上班。\n依据：国务院
+ 办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
+ ce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-spring-festival-20260228@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月15日（农历腊月二十八、周
+ 日）至23日（农历正月初七、周一）放假调休，共9天。2
+ 月14日（周六）、2月28日（周六）上班。\n依据：国务院
+ 办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
+ ce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-labor-day-20260509@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:劳动节（班）
+DESCRIPTION:劳动节调休补班。\n5月1日（周五）至5日（周二
+ ）放假调休，共5天。5月9日（周六）上班。\n依据：国务
+ 院办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zh
+ engce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-national-day-20260920@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周四）至7日（周三
+ ）放假调休，共7天。9月20日（周日）、10月10日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2025〕7号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-national-day-20261010@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周四）至7日（周三
+ ）放假调休，共7天。9月20日（周日）、10月10日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2025〕7号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-spring-festival-20270131@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月5日（农历除夕、周五）至13
+ 日（农历正月初八、周六）放假调休，共9天。1月31日（
+ 周日）、2月14日（周日）上班。\n依据：国务院办公厅 
+ 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-spring-festival-20270214@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月5日（农历除夕、周五）至13
+ 日（农历正月初八、周六）放假调休，共9天。1月31日（
+ 周日）、2月14日（周日）上班。\n依据：国务院办公厅 
+ 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-labor-day-20270508@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:劳动节（班）
+DESCRIPTION:劳动节调休补班。\n5月1日（周六）至5日（周三
+ ）放假调休，共5天。5月8日（周六）上班。\n依据：国务
+ 院办公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/z
+ hengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-national-day-20270926@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周五）至7日（周四
+ ）放假调休，共7天。9月26日（周日）、10月9日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2026〕10号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-national-day-20271009@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周五）至7日（周四
+ ）放假调休，共7天。9月26日（周日）、10月9日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2026〕10号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

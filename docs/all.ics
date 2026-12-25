@@ -1,0 +1,3162 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shane Chang//cn-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国日历（节假日·农历·节气）
+X-WR-CALDESC:China official statutory holidays & makeup workdays (gov.cn)\,
+  traditional lunar festivals\, and 24 solar terms (HKO)\, deduplicated.
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cn-cal-rest-2025-new-year@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250101
+DTEND;VALUE=DATE:20250102
+SUMMARY:元旦（休）
+DESCRIPTION:1月1日（周三）放假1天，不调休。\n依据：国务
+ 院办公厅 国办发明电〔2024〕12号\n原文：https://www.gov.cn/z
+ hengce/zhengceku/202411/content_6986383.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaohan-20250105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历腊月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-laba-20250107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250107
+DTEND;VALUE=DATE:20250108
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-dahan-20250120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250120
+DTEND;VALUE=DATE:20250121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-spring-festival-20250126@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250126
+DTEND;VALUE=DATE:20250127
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n1月28日（农历除夕、周二）至2
+ 月4日（农历正月初七、周二）放假调休，共8天。1月26日
+ （周日）、2月8日（周六）上班。\n依据：国务院办公厅 
+ 国办发明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202411/content_6986383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-chuxi-20250128@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250128
+DTEND;VALUE=DATE:20250129
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2025-spring-festival@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250128
+DTEND;VALUE=DATE:20250205
+SUMMARY:春节（休）
+DESCRIPTION:1月28日（农历除夕、周二）至2月4日（农历正月
+ 初七、周二）放假调休，共8天。1月26日（周日）、2月8
+ 日（周六）上班。\n依据：国务院办公厅 国办发明电〔20
+ 24〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_6
+ 986383.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-spring-day1-20250129@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250129
+DTEND;VALUE=DATE:20250130
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-lichun-20250203@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250203
+DTEND;VALUE=DATE:20250204
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历正月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-spring-festival-20250208@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250208
+DTEND;VALUE=DATE:20250209
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n1月28日（农历除夕、周二）至2
+ 月4日（农历正月初七、周二）放假调休，共8天。1月26日
+ （周日）、2月8日（周六）上班。\n依据：国务院办公厅 
+ 国办发明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202411/content_6986383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-lantern-20250212@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250212
+DTEND;VALUE=DATE:20250213
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-yushui-20250218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250218
+DTEND;VALUE=DATE:20250219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-longtaitou-20250301@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-jingzhe-20250305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历二月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-chunfen-20250320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250320
+DTEND;VALUE=DATE:20250321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-qingming-20250404@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250404
+DTEND;VALUE=DATE:20250405
+SUMMARY:清明（节气）
+DESCRIPTION:二十四节气 · 清明（农历三月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2025-qingming@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250404
+DTEND;VALUE=DATE:20250407
+SUMMARY:清明节（休）
+DESCRIPTION:4月4日（周五）至6日（周日）放假，共3天。\n依
+ 据：国务院办公厅 国办发明电〔2024〕12号\n原文：https://
+ www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-guyu-20250420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-labor-day-20250427@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250427
+DTEND;VALUE=DATE:20250428
+SUMMARY:劳动节（班）
+DESCRIPTION:劳动节调休补班。\n5月1日（周四）至5日（周一
+ ）放假调休，共5天。4月27日（周日）上班。\n依据：国
+ 务院办公厅 国办发明电〔2024〕12号\n原文：https://www.gov.c
+ n/zhengce/zhengceku/202411/content_6986383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2025-labor-day@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250501
+DTEND;VALUE=DATE:20250506
+SUMMARY:劳动节（休）
+DESCRIPTION:5月1日（周四）至5日（周一）放假调休，共5天
+ 。4月27日（周日）上班。\n依据：国务院办公厅 国办发
+ 明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/20241
+ 1/content_6986383.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-lixia-20250505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250505
+DTEND;VALUE=DATE:20250506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月初八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaoman-20250521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2025-dragon-boat@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250531
+DTEND;VALUE=DATE:20250603
+SUMMARY:端午节（休）
+DESCRIPTION:5月31日（周六）至6月2日（周一）放假，共3天。
+ \n依据：国务院办公厅 国办发明电〔2024〕12号\n原文：htt
+ ps://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-mangzhong-20250605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250605
+DTEND;VALUE=DATE:20250606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiazhi-20250621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaoshu-20250707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250707
+DTEND;VALUE=DATE:20250708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历六月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-dashu-20250722@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250722
+DTEND;VALUE=DATE:20250723
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-liqiu-20250807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250807
+DTEND;VALUE=DATE:20250808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历闰六月十四）。\n数据
+ 来源：香港天文台官方公历农历对照表（东八区 / GB/T 336
+ 61）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T20
+ 25c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-chushu-20250823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-qixi-20250829@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-bailu-20250907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-qiufen-20250923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-national-and-mid-autumn-20250928@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20250928
+DTEND;VALUE=DATE:20250929
+SUMMARY:国庆节、中秋节（班）
+DESCRIPTION:国庆节、中秋节调休补班。\n10月1日（周三）至8
+ 日（周三）放假调休，共8天。9月28日（周日）、10月11日
+ （周六）上班。\n依据：国务院办公厅 国办发明电〔2024
+ 〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_698
+ 6383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2025-national-and-mid-autumn@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20251001
+DTEND;VALUE=DATE:20251009
+SUMMARY:国庆节、中秋节（休）
+DESCRIPTION:10月1日（周三）至8日（周三）放假调休，共8天
+ 。9月28日（周日）、10月11日（周六）上班。\n依据：国
+ 务院办公厅 国办发明电〔2024〕12号\n原文：https://www.gov.c
+ n/zhengce/zhengceku/202411/content_6986383.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-hanlu-20251008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251008
+DTEND;VALUE=DATE:20251009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历八月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2025-national-and-mid-autumn-20251011@shanezchang.github.io
+DTSTAMP:20241112T000000Z
+DTSTART;VALUE=DATE:20251011
+DTEND;VALUE=DATE:20251012
+SUMMARY:国庆节、中秋节（班）
+DESCRIPTION:国庆节、中秋节调休补班。\n10月1日（周三）至8
+ 日（周三）放假调休，共8天。9月28日（周日）、10月11日
+ （周六）上班。\n依据：国务院办公厅 国办发明电〔2024
+ 〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_698
+ 6383.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-shuangjiang-20251023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-double-ninth-20251029@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-lidong-20251107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251107
+DTEND;VALUE=DATE:20251108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历九月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaoxue-20251122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251122
+DTEND;VALUE=DATE:20251123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-daxue-20251207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251207
+DTEND;VALUE=DATE:20251208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历十月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-dongzhi-20251221@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2026-new-year@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260104
+SUMMARY:元旦（休）
+DESCRIPTION:1月1日（周四）至3日（周六）放假调休，共3天
+ 。1月4日（周日）上班。\n依据：国务院办公厅 国办发明
+ 电〔2025〕7号\n原文：https://www.gov.cn/zhengce/zhengceku/202511/co
+ ntent_7047091.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-new-year-20260104@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+SUMMARY:元旦（班）
+DESCRIPTION:元旦调休补班。\n1月1日（周四）至3日（周六）
+ 放假调休，共3天。1月4日（周日）上班。\n依据：国务院
+ 办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
+ ce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaohan-20260105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历冬月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-dahan-20260120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-laba-20260126@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-lichun-20260204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历腊月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-spring-festival-20260214@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260214
+DTEND;VALUE=DATE:20260215
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月15日（农历腊月二十八、周
+ 日）至23日（农历正月初七、周一）放假调休，共9天。2
+ 月14日（周六）、2月28日（周六）上班。\n依据：国务院
+ 办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
+ ce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2026-spring-festival@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260224
+SUMMARY:春节（休）
+DESCRIPTION:2月15日（农历腊月二十八、周日）至23日（农历
+ 正月初七、周一）放假调休，共9天。2月14日（周六）、2
+ 月28日（周六）上班。\n依据：国务院办公厅 国办发明电
+ 〔2025〕7号\n原文：https://www.gov.cn/zhengce/zhengceku/202511/conte
+ nt_7047091.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-chuxi-20260216@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-spring-day1-20260217@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-yushui-20260218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-spring-festival-20260228@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260228
+DTEND;VALUE=DATE:20260301
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月15日（农历腊月二十八、周
+ 日）至23日（农历正月初七、周一）放假调休，共9天。2
+ 月14日（周六）、2月28日（周六）上班。\n依据：国务院
+ 办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
+ ce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-lantern-20260303@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-jingzhe-20260305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历正月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-longtaitou-20260320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-chunfen-20260320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2026-qingming@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260404
+DTEND;VALUE=DATE:20260407
+SUMMARY:清明节（休）
+DESCRIPTION:4月4日（周六）至6日（周一）放假，共3天。\n依
+ 据：国务院办公厅 国办发明电〔2025〕7号\n原文：https://w
+ ww.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-qingming-20260405@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:清明（节气）
+DESCRIPTION:二十四节气 · 清明（农历二月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-guyu-20260420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2026-labor-day@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260506
+SUMMARY:劳动节（休）
+DESCRIPTION:5月1日（周五）至5日（周二）放假调休，共5天
+ 。5月9日（周六）上班。\n依据：国务院办公厅 国办发明
+ 电〔2025〕7号\n原文：https://www.gov.cn/zhengce/zhengceku/202511/co
+ ntent_7047091.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-lixia-20260505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历三月十九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-labor-day-20260509@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260509
+DTEND;VALUE=DATE:20260510
+SUMMARY:劳动节（班）
+DESCRIPTION:劳动节调休补班。\n5月1日（周五）至5日（周二
+ ）放假调休，共5天。5月9日（周六）上班。\n依据：国务
+ 院办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zh
+ engce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaoman-20260521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月初五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-mangzhong-20260605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历四月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2026-dragon-boat@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260622
+SUMMARY:端午节（休）
+DESCRIPTION:6月19日（周五）至21日（周日）放假，共3天。\n
+ 依据：国务院办公厅 国办发明电〔2025〕7号\n原文：https:
+ //www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiazhi-20260621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaoshu-20260707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历五月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-dashu-20260723@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-liqiu-20260807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历六月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-qixi-20260819@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-chushu-20260823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月十一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-bailu-20260907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-national-day-20260920@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周四）至7日（周三
+ ）放假调休，共7天。9月20日（周日）、10月10日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2025〕7号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-qiufen-20260923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2026-mid-autumn@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260928
+SUMMARY:中秋节（休）
+DESCRIPTION:9月25日（周五）至27日（周日）放假，共3天。\n
+ 依据：国务院办公厅 国办发明电〔2025〕7号\n原文：https:
+ //www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2026-national-day@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261008
+SUMMARY:国庆节（休）
+DESCRIPTION:10月1日（周四）至7日（周三）放假调休，共7天
+ 。9月20日（周日）、10月10日（周六）上班。\n依据：国
+ 务院办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn
+ /zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-hanlu-20261008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历八月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2026-national-day-20261010@shanezchang.github.io
+DTSTAMP:20251104T000000Z
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20261011
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周四）至7日（周三
+ ）放假调休，共7天。9月20日（周日）、10月10日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2025〕7号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-double-ninth-20261018@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-shuangjiang-20261023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-lidong-20261107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历九月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaoxue-20261122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-daxue-20261207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历十月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-dongzhi-20261222@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2027-new-year@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:元旦（休）
+DESCRIPTION:1月1日（周五）至3日（周日）放假，共3天。\n依
+ 据：国务院办公厅 国办发明电〔2026〕10号\n原文：https://
+ www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaohan-20270105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历冬月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-laba-20270115@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-dahan-20270120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-spring-festival-20270131@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月5日（农历除夕、周五）至13
+ 日（农历正月初八、周六）放假调休，共9天。1月31日（
+ 周日）、2月14日（周日）上班。\n依据：国务院办公厅 
+ 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-lichun-20270204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历腊月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-chuxi-20270205@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2027-spring-festival@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270214
+SUMMARY:春节（休）
+DESCRIPTION:2月5日（农历除夕、周五）至13日（农历正月初
+ 八、周六）放假调休，共9天。1月31日（周日）、2月14日
+ （周日）上班。\n依据：国务院办公厅 国办发明电〔2026
+ 〕10号\n原文：https://www.gov.cn/zhengce/zhengceku/202611/content_708
+ 5102.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-spring-day1-20270206@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-spring-festival-20270214@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:春节（班）
+DESCRIPTION:春节调休补班。\n2月5日（农历除夕、周五）至13
+ 日（农历正月初八、周六）放假调休，共9天。1月31日（
+ 周日）、2月14日（周日）上班。\n依据：国务院办公厅 
+ 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengc
+ eku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-yushui-20270219@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-lantern-20270220@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-jingzhe-20270306@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历正月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-longtaitou-20270309@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-chunfen-20270321@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2027-qingming@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270406
+SUMMARY:清明节（休）
+DESCRIPTION:4月3日（周六）至5日（周一）放假，共3天。\n依
+ 据：国务院办公厅 国办发明电〔2026〕10号\n原文：https://
+ www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-qingming-20270405@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:清明（节气）
+DESCRIPTION:二十四节气 · 清明（农历二月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-guyu-20270420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2027-labor-day@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270506
+SUMMARY:劳动节（休）
+DESCRIPTION:5月1日（周六）至5日（周三）放假调休，共5天
+ 。5月8日（周六）上班。\n依据：国务院办公厅 国办发明
+ 电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengceku/202611/c
+ ontent_7085102.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-lixia-20270506@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-labor-day-20270508@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:劳动节（班）
+DESCRIPTION:劳动节调休补班。\n5月1日（周六）至5日（周三
+ ）放假调休，共5天。5月8日（周六）上班。\n依据：国务
+ 院办公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/z
+ hengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaoman-20270521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-mangzhong-20270606@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2027-dragon-boat@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:端午节（休）
+DESCRIPTION:6月9日（周三）放假，共1天。\n依据：国务院办
+ 公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce
+ /zhengceku/202611/content_7085102.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiazhi-20270621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaoshu-20270707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历六月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-dashu-20270723@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-qixi-20270808@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-liqiu-20270808@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历七月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-chushu-20270823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月廿二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-bailu-20270908@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历八月初八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2027-mid-autumn@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:中秋节（休）
+DESCRIPTION:9月15日（周三）放假，共1天。\n依据：国务院办
+ 公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce
+ /zhengceku/202611/content_7085102.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-qiufen-20270923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-national-day-20270926@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周五）至7日（周四
+ ）放假调休，共7天。9月26日（周日）、10月9日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2026〕10号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-rest-2027-national-day@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271008
+SUMMARY:国庆节（休）
+DESCRIPTION:10月1日（周五）至7日（周四）放假调休，共7天
+ 。9月26日（周日）、10月9日（周六）上班。\n依据：国务
+ 院办公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/z
+ hengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:法定节假日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-double-ninth-20271008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-hanlu-20271008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历九月初九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-work-2027-national-day-20271009@shanezchang.github.io
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:国庆节（班）
+DESCRIPTION:国庆节调休补班。\n10月1日（周五）至7日（周四
+ ）放假调休，共7天。9月26日（周日）、10月9日（周六）
+ 上班。\n依据：国务院办公厅 国办发明电〔2026〕10号\n原
+ 文：https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+CATEGORIES:调休补班
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-shuangjiang-20271023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-lidong-20271107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历十月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaoxue-20271122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-daxue-20271207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历冬月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-dongzhi-20271222@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-laba-20280104@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaohan-20280106@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历腊月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-dahan-20280120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-chuxi-20280125@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-spring-day1-20280126@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-lichun-20280204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280204
+DTEND;VALUE=DATE:20280205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历正月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-lantern-20280209@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-yushui-20280219@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280220
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-longtaitou-20280226@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-jingzhe-20280305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280305
+DTEND;VALUE=DATE:20280306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历二月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-chunfen-20280320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-qingming-20280404@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历三月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-guyu-20280419@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280420
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-lixia-20280505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月十一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaoman-20280520@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-dragon-boat-20280528@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-mangzhong-20280605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiazhi-20280621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaoshu-20280706@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历闰五月十四）。\n数据
+ 来源：香港天文台官方公历农历对照表（东八区 / GB/T 336
+ 61）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T20
+ 28c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-dashu-20280722@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-liqiu-20280807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历六月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-chushu-20280822@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-qixi-20280826@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280826
+DTEND;VALUE=DATE:20280827
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-bailu-20280907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280907
+DTEND;VALUE=DATE:20280908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月十九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-qiufen-20280922@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280922
+DTEND;VALUE=DATE:20280923
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-mid-autumn-20281003@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-hanlu-20281008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历八月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-shuangjiang-20281023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-double-ninth-20281026@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-lidong-20281107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历九月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaoxue-20281122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281122
+DTEND;VALUE=DATE:20281123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-daxue-20281206@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281206
+DTEND;VALUE=DATE:20281207
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历十月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-dongzhi-20281221@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281221
+DTEND;VALUE=DATE:20281222
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaohan-20290105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290105
+DTEND;VALUE=DATE:20290106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历冬月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-dahan-20290120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290120
+DTEND;VALUE=DATE:20290121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-laba-20290122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290123
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-lichun-20290203@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290203
+DTEND;VALUE=DATE:20290204
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历腊月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-chuxi-20290212@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-spring-day1-20290213@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-yushui-20290218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290218
+DTEND;VALUE=DATE:20290219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-lantern-20290227@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-jingzhe-20290305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290305
+DTEND;VALUE=DATE:20290306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历正月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-longtaitou-20290316@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290316
+DTEND;VALUE=DATE:20290317
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-chunfen-20290320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290320
+DTEND;VALUE=DATE:20290321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-qingming-20290404@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290404
+DTEND;VALUE=DATE:20290405
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历二月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-guyu-20290420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290420
+DTEND;VALUE=DATE:20290421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-lixia-20290505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290505
+DTEND;VALUE=DATE:20290506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历三月廿二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaoman-20290521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290521
+DTEND;VALUE=DATE:20290522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月初九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-mangzhong-20290605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290605
+DTEND;VALUE=DATE:20290606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历四月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-dragon-boat-20290616@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290616
+DTEND;VALUE=DATE:20290617
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiazhi-20290621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290621
+DTEND;VALUE=DATE:20290622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaoshu-20290707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290707
+DTEND;VALUE=DATE:20290708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历五月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-dashu-20290722@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290722
+DTEND;VALUE=DATE:20290723
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月十二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-liqiu-20290807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290807
+DTEND;VALUE=DATE:20290808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历六月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-qixi-20290816@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290816
+DTEND;VALUE=DATE:20290817
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-chushu-20290823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290823
+DTEND;VALUE=DATE:20290824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-bailu-20290907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290907
+DTEND;VALUE=DATE:20290908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-mid-autumn-20290922@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-qiufen-20290923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290923
+DTEND;VALUE=DATE:20290924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-hanlu-20291008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历九月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-double-ninth-20291016@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291016
+DTEND;VALUE=DATE:20291017
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-shuangjiang-20291023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291023
+DTEND;VALUE=DATE:20291024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-lidong-20291107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291107
+DTEND;VALUE=DATE:20291108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历十月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaoxue-20291122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291122
+DTEND;VALUE=DATE:20291123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-daxue-20291207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291207
+DTEND;VALUE=DATE:20291208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历冬月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-dongzhi-20291221@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291221
+DTEND;VALUE=DATE:20291222
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaohan-20300105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300105
+DTEND;VALUE=DATE:20300106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历腊月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-laba-20300111@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300111
+DTEND;VALUE=DATE:20300112
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-dahan-20300120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300120
+DTEND;VALUE=DATE:20300121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-chuxi-20300202@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300202
+DTEND;VALUE=DATE:20300203
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月三十，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-spring-day1-20300203@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300203
+DTEND;VALUE=DATE:20300204
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-lichun-20300204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300204
+DTEND;VALUE=DATE:20300205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历正月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-lantern-20300217@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300217
+DTEND;VALUE=DATE:20300218
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-yushui-20300218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300218
+DTEND;VALUE=DATE:20300219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-longtaitou-20300305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-jingzhe-20300305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历二月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-chunfen-20300320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300320
+DTEND;VALUE=DATE:20300321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-qingming-20300405@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300405
+DTEND;VALUE=DATE:20300406
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历三月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-guyu-20300420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300420
+DTEND;VALUE=DATE:20300421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-lixia-20300505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300505
+DTEND;VALUE=DATE:20300506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaoman-20300521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300521
+DTEND;VALUE=DATE:20300522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-dragon-boat-20300605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300605
+DTEND;VALUE=DATE:20300606
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-mangzhong-20300605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300605
+DTEND;VALUE=DATE:20300606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月初五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiazhi-20300621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300621
+DTEND;VALUE=DATE:20300622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaoshu-20300707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300707
+DTEND;VALUE=DATE:20300708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历六月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-dashu-20300723@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300723
+DTEND;VALUE=DATE:20300724
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-qixi-20300805@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300805
+DTEND;VALUE=DATE:20300806
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-liqiu-20300807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300807
+DTEND;VALUE=DATE:20300808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历七月初九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-chushu-20300823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300823
+DTEND;VALUE=DATE:20300824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-bailu-20300907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300907
+DTEND;VALUE=DATE:20300908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历八月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-mid-autumn-20300912@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300912
+DTEND;VALUE=DATE:20300913
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-qiufen-20300923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300923
+DTEND;VALUE=DATE:20300924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-double-ninth-20301005@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301005
+DTEND;VALUE=DATE:20301006
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-hanlu-20301008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301008
+DTEND;VALUE=DATE:20301009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历九月十二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-shuangjiang-20301023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301023
+DTEND;VALUE=DATE:20301024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月廿七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-lidong-20301107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301107
+DTEND;VALUE=DATE:20301108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历十月十二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaoxue-20301122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301122
+DTEND;VALUE=DATE:20301123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月廿七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-daxue-20301207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301207
+DTEND;VALUE=DATE:20301208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历冬月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-dongzhi-20301222@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301222
+DTEND;VALUE=DATE:20301223
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

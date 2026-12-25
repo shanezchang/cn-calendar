@@ -1,0 +1,2027 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shane Chang//cn-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国二十四节气
+X-WR-CALDESC:All 24 Chinese solar terms derived from Hong Kong Observatory 
+ official astronomical tables (UTC+8).
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaohan-20250105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250105
+DTEND;VALUE=DATE:20250106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历腊月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-dahan-20250120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250120
+DTEND;VALUE=DATE:20250121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-lichun-20250203@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250203
+DTEND;VALUE=DATE:20250204
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历正月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-yushui-20250218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250218
+DTEND;VALUE=DATE:20250219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-jingzhe-20250305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250305
+DTEND;VALUE=DATE:20250306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历二月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-chunfen-20250320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250320
+DTEND;VALUE=DATE:20250321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-qingming-20250404@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250404
+DTEND;VALUE=DATE:20250405
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历三月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-guyu-20250420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250420
+DTEND;VALUE=DATE:20250421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-lixia-20250505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250505
+DTEND;VALUE=DATE:20250506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月初八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaoman-20250521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250521
+DTEND;VALUE=DATE:20250522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-mangzhong-20250605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250605
+DTEND;VALUE=DATE:20250606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiazhi-20250621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250621
+DTEND;VALUE=DATE:20250622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaoshu-20250707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250707
+DTEND;VALUE=DATE:20250708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历六月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-dashu-20250722@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250722
+DTEND;VALUE=DATE:20250723
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-liqiu-20250807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250807
+DTEND;VALUE=DATE:20250808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历闰六月十四）。\n数据
+ 来源：香港天文台官方公历农历对照表（东八区 / GB/T 336
+ 61）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T20
+ 25c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-chushu-20250823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250823
+DTEND;VALUE=DATE:20250824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-bailu-20250907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250907
+DTEND;VALUE=DATE:20250908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-qiufen-20250923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250923
+DTEND;VALUE=DATE:20250924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-hanlu-20251008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251008
+DTEND;VALUE=DATE:20251009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历八月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-shuangjiang-20251023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251023
+DTEND;VALUE=DATE:20251024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-lidong-20251107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251107
+DTEND;VALUE=DATE:20251108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历九月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-xiaoxue-20251122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251122
+DTEND;VALUE=DATE:20251123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-daxue-20251207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251207
+DTEND;VALUE=DATE:20251208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历十月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2025-dongzhi-20251221@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251221
+DTEND;VALUE=DATE:20251222
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaohan-20260105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260105
+DTEND;VALUE=DATE:20260106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历冬月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-dahan-20260120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260120
+DTEND;VALUE=DATE:20260121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-lichun-20260204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260204
+DTEND;VALUE=DATE:20260205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历腊月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-yushui-20260218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260218
+DTEND;VALUE=DATE:20260219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-jingzhe-20260305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260305
+DTEND;VALUE=DATE:20260306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历正月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-chunfen-20260320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-qingming-20260405@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历二月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-guyu-20260420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-lixia-20260505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历三月十九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaoman-20260521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260521
+DTEND;VALUE=DATE:20260522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月初五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-mangzhong-20260605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260605
+DTEND;VALUE=DATE:20260606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历四月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiazhi-20260621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaoshu-20260707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260707
+DTEND;VALUE=DATE:20260708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历五月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-dashu-20260723@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260723
+DTEND;VALUE=DATE:20260724
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-liqiu-20260807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260807
+DTEND;VALUE=DATE:20260808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历六月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-chushu-20260823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月十一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-bailu-20260907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260907
+DTEND;VALUE=DATE:20260908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-qiufen-20260923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-hanlu-20261008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历八月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-shuangjiang-20261023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-lidong-20261107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历九月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-xiaoxue-20261122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-daxue-20261207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历十月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2026-dongzhi-20261222@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaohan-20270105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历冬月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-dahan-20270120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-lichun-20270204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历腊月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-yushui-20270219@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-jingzhe-20270306@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历正月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-chunfen-20270321@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-qingming-20270405@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历二月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-guyu-20270420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-lixia-20270506@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaoman-20270521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-mangzhong-20270606@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiazhi-20270621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaoshu-20270707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历六月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-dashu-20270723@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-liqiu-20270808@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历七月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-chushu-20270823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月廿二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-bailu-20270908@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历八月初八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-qiufen-20270923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-hanlu-20271008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历九月初九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-shuangjiang-20271023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-lidong-20271107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历十月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-xiaoxue-20271122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-daxue-20271207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历冬月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2027-dongzhi-20271222@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaohan-20280106@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历腊月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-dahan-20280120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280120
+DTEND;VALUE=DATE:20280121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-lichun-20280204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280204
+DTEND;VALUE=DATE:20280205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历正月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-yushui-20280219@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280219
+DTEND;VALUE=DATE:20280220
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-jingzhe-20280305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280305
+DTEND;VALUE=DATE:20280306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历二月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-chunfen-20280320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-qingming-20280404@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280404
+DTEND;VALUE=DATE:20280405
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历三月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-guyu-20280419@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280419
+DTEND;VALUE=DATE:20280420
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-lixia-20280505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280505
+DTEND;VALUE=DATE:20280506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月十一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaoman-20280520@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-mangzhong-20280605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiazhi-20280621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaoshu-20280706@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280706
+DTEND;VALUE=DATE:20280707
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历闰五月十四）。\n数据
+ 来源：香港天文台官方公历农历对照表（东八区 / GB/T 336
+ 61）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T20
+ 28c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-dashu-20280722@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280722
+DTEND;VALUE=DATE:20280723
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-liqiu-20280807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历六月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-chushu-20280822@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280822
+DTEND;VALUE=DATE:20280823
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-bailu-20280907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280907
+DTEND;VALUE=DATE:20280908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月十九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-qiufen-20280922@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280922
+DTEND;VALUE=DATE:20280923
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-hanlu-20281008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历八月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-shuangjiang-20281023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-lidong-20281107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历九月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-xiaoxue-20281122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281122
+DTEND;VALUE=DATE:20281123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-daxue-20281206@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281206
+DTEND;VALUE=DATE:20281207
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历十月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2028-dongzhi-20281221@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281221
+DTEND;VALUE=DATE:20281222
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaohan-20290105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290105
+DTEND;VALUE=DATE:20290106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历冬月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-dahan-20290120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290120
+DTEND;VALUE=DATE:20290121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-lichun-20290203@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290203
+DTEND;VALUE=DATE:20290204
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历腊月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-yushui-20290218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290218
+DTEND;VALUE=DATE:20290219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-jingzhe-20290305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290305
+DTEND;VALUE=DATE:20290306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历正月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-chunfen-20290320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290320
+DTEND;VALUE=DATE:20290321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月初六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-qingming-20290404@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290404
+DTEND;VALUE=DATE:20290405
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历二月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-guyu-20290420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290420
+DTEND;VALUE=DATE:20290421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-lixia-20290505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290505
+DTEND;VALUE=DATE:20290506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历三月廿二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaoman-20290521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290521
+DTEND;VALUE=DATE:20290522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月初九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-mangzhong-20290605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290605
+DTEND;VALUE=DATE:20290606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历四月廿四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiazhi-20290621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290621
+DTEND;VALUE=DATE:20290622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaoshu-20290707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290707
+DTEND;VALUE=DATE:20290708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历五月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-dashu-20290722@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290722
+DTEND;VALUE=DATE:20290723
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月十二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-liqiu-20290807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290807
+DTEND;VALUE=DATE:20290808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历六月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-chushu-20290823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290823
+DTEND;VALUE=DATE:20290824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月十四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-bailu-20290907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290907
+DTEND;VALUE=DATE:20290908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历七月廿九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-qiufen-20290923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290923
+DTEND;VALUE=DATE:20290924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-hanlu-20291008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历九月初一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-shuangjiang-20291023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291023
+DTEND;VALUE=DATE:20291024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-lidong-20291107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291107
+DTEND;VALUE=DATE:20291108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历十月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-xiaoxue-20291122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291122
+DTEND;VALUE=DATE:20291123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-daxue-20291207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291207
+DTEND;VALUE=DATE:20291208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历冬月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2029-dongzhi-20291221@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291221
+DTEND;VALUE=DATE:20291222
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaohan-20300105@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300105
+DTEND;VALUE=DATE:20300106
+SUMMARY:小寒
+DESCRIPTION:二十四节气 · 小寒（农历腊月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-dahan-20300120@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300120
+DTEND;VALUE=DATE:20300121
+SUMMARY:大寒
+DESCRIPTION:二十四节气 · 大寒（农历腊月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-lichun-20300204@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300204
+DTEND;VALUE=DATE:20300205
+SUMMARY:立春
+DESCRIPTION:二十四节气 · 立春（农历正月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-yushui-20300218@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300218
+DTEND;VALUE=DATE:20300219
+SUMMARY:雨水
+DESCRIPTION:二十四节气 · 雨水（农历正月十六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-jingzhe-20300305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:惊蛰
+DESCRIPTION:二十四节气 · 惊蛰（农历二月初二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-chunfen-20300320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300320
+DTEND;VALUE=DATE:20300321
+SUMMARY:春分
+DESCRIPTION:二十四节气 · 春分（农历二月十七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-qingming-20300405@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300405
+DTEND;VALUE=DATE:20300406
+SUMMARY:清明
+DESCRIPTION:二十四节气 · 清明（农历三月初三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-guyu-20300420@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300420
+DTEND;VALUE=DATE:20300421
+SUMMARY:谷雨
+DESCRIPTION:二十四节气 · 谷雨（农历三月十八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-lixia-20300505@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300505
+DTEND;VALUE=DATE:20300506
+SUMMARY:立夏
+DESCRIPTION:二十四节气 · 立夏（农历四月初四）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaoman-20300521@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300521
+DTEND;VALUE=DATE:20300522
+SUMMARY:小满
+DESCRIPTION:二十四节气 · 小满（农历四月二十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-mangzhong-20300605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300605
+DTEND;VALUE=DATE:20300606
+SUMMARY:芒种
+DESCRIPTION:二十四节气 · 芒种（农历五月初五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiazhi-20300621@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300621
+DTEND;VALUE=DATE:20300622
+SUMMARY:夏至
+DESCRIPTION:二十四节气 · 夏至（农历五月廿一）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaoshu-20300707@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300707
+DTEND;VALUE=DATE:20300708
+SUMMARY:小暑
+DESCRIPTION:二十四节气 · 小暑（农历六月初七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-dashu-20300723@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300723
+DTEND;VALUE=DATE:20300724
+SUMMARY:大暑
+DESCRIPTION:二十四节气 · 大暑（农历六月廿三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-liqiu-20300807@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300807
+DTEND;VALUE=DATE:20300808
+SUMMARY:立秋
+DESCRIPTION:二十四节气 · 立秋（农历七月初九）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-chushu-20300823@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300823
+DTEND;VALUE=DATE:20300824
+SUMMARY:处暑
+DESCRIPTION:二十四节气 · 处暑（农历七月廿五）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-bailu-20300907@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300907
+DTEND;VALUE=DATE:20300908
+SUMMARY:白露
+DESCRIPTION:二十四节气 · 白露（农历八月初十）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-qiufen-20300923@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300923
+DTEND;VALUE=DATE:20300924
+SUMMARY:秋分
+DESCRIPTION:二十四节气 · 秋分（农历八月廿六）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-hanlu-20301008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301008
+DTEND;VALUE=DATE:20301009
+SUMMARY:寒露
+DESCRIPTION:二十四节气 · 寒露（农历九月十二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-shuangjiang-20301023@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301023
+DTEND;VALUE=DATE:20301024
+SUMMARY:霜降
+DESCRIPTION:二十四节气 · 霜降（农历九月廿七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-lidong-20301107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301107
+DTEND;VALUE=DATE:20301108
+SUMMARY:立冬
+DESCRIPTION:二十四节气 · 立冬（农历十月十二）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-xiaoxue-20301122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301122
+DTEND;VALUE=DATE:20301123
+SUMMARY:小雪
+DESCRIPTION:二十四节气 · 小雪（农历十月廿七）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-daxue-20301207@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301207
+DTEND;VALUE=DATE:20301208
+SUMMARY:大雪
+DESCRIPTION:二十四节气 · 大雪（农历冬月十三）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-term-2030-dongzhi-20301222@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301222
+DTEND;VALUE=DATE:20301223
+SUMMARY:冬至
+DESCRIPTION:二十四节气 · 冬至（农历冬月廿八）。\n数据来
+ 源：香港天文台官方公历农历对照表（东八区 / GB/T 33661
+ ）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030
+ c.txt
+CATEGORIES:二十四节气
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

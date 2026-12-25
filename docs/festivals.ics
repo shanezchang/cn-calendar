@@ -1,0 +1,719 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shane Chang//cn-calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国传统农历节日
+X-WR-CALDESC:Canonical Chinese traditional lunar festivals derived from Hon
+ g Kong Observatory tables (UTC+8).
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-laba-20250107@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250107
+DTEND;VALUE=DATE:20250108
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-chuxi-20250128@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250128
+DTEND;VALUE=DATE:20250129
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-spring-day1-20250129@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250129
+DTEND;VALUE=DATE:20250130
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-lantern-20250212@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250212
+DTEND;VALUE=DATE:20250213
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-longtaitou-20250301@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250301
+DTEND;VALUE=DATE:20250302
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-dragon-boat-20250531@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250531
+DTEND;VALUE=DATE:20250601
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-qixi-20250829@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250829
+DTEND;VALUE=DATE:20250830
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-mid-autumn-20251006@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251006
+DTEND;VALUE=DATE:20251007
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2025-double-ninth-20251029@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251029
+DTEND;VALUE=DATE:20251030
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2025c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-laba-20260126@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260126
+DTEND;VALUE=DATE:20260127
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-chuxi-20260216@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-spring-day1-20260217@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260217
+DTEND;VALUE=DATE:20260218
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-lantern-20260303@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260303
+DTEND;VALUE=DATE:20260304
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-longtaitou-20260320@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-dragon-boat-20260619@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260619
+DTEND;VALUE=DATE:20260620
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-qixi-20260819@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260820
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-mid-autumn-20260925@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20260926
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2026-double-ninth-20261018@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2026c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-laba-20270115@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-chuxi-20270205@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-spring-day1-20270206@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-lantern-20270220@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-longtaitou-20270309@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-dragon-boat-20270609@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270610
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-qixi-20270808@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-mid-autumn-20270915@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2027-double-ninth-20271008@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2027c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-laba-20280104@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280104
+DTEND;VALUE=DATE:20280105
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-chuxi-20280125@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-spring-day1-20280126@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-lantern-20280209@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280209
+DTEND;VALUE=DATE:20280210
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-longtaitou-20280226@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280226
+DTEND;VALUE=DATE:20280227
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-dragon-boat-20280528@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-qixi-20280826@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280826
+DTEND;VALUE=DATE:20280827
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-mid-autumn-20281003@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281003
+DTEND;VALUE=DATE:20281004
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2028-double-ninth-20281026@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281026
+DTEND;VALUE=DATE:20281027
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2028c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-laba-20290122@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290123
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-chuxi-20290212@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290213
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月廿九，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-spring-day1-20290213@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290213
+DTEND;VALUE=DATE:20290214
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-lantern-20290227@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290227
+DTEND;VALUE=DATE:20290228
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-longtaitou-20290316@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290316
+DTEND;VALUE=DATE:20290317
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-dragon-boat-20290616@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290616
+DTEND;VALUE=DATE:20290617
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-qixi-20290816@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290816
+DTEND;VALUE=DATE:20290817
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-mid-autumn-20290922@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2029-double-ninth-20291016@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20291016
+DTEND;VALUE=DATE:20291017
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2029c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-laba-20300111@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300111
+DTEND;VALUE=DATE:20300112
+SUMMARY:腊八节
+DESCRIPTION:传统农历节日（农历腊月初八）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-chuxi-20300202@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300202
+DTEND;VALUE=DATE:20300203
+SUMMARY:除夕
+DESCRIPTION:传统农历节日（农历腊月三十，春节前夜）。\n
+ 数据来源：香港天文台官方公历农历对照表（东八区 / GB
+ /T 33661）\n原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/fil
+ es/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-spring-day1-20300203@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300203
+DTEND;VALUE=DATE:20300204
+SUMMARY:春节（初一）
+DESCRIPTION:传统农历节日（农历正月初一）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-lantern-20300217@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300217
+DTEND;VALUE=DATE:20300218
+SUMMARY:元宵节
+DESCRIPTION:传统农历节日（农历正月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-longtaitou-20300305@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300305
+DTEND;VALUE=DATE:20300306
+SUMMARY:龙抬头
+DESCRIPTION:传统农历节日（农历二月初二）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-dragon-boat-20300605@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300605
+DTEND;VALUE=DATE:20300606
+SUMMARY:端午节
+DESCRIPTION:传统农历节日（农历五月初五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-qixi-20300805@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300805
+DTEND;VALUE=DATE:20300806
+SUMMARY:七夕节
+DESCRIPTION:传统农历节日（农历七月初七）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-mid-autumn-20300912@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20300912
+DTEND;VALUE=DATE:20300913
+SUMMARY:中秋节
+DESCRIPTION:传统农历节日（农历八月十五）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cn-cal-festival-2030-double-ninth-20301005@shanezchang.github.io
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20301005
+DTEND;VALUE=DATE:20301006
+SUMMARY:重阳节
+DESCRIPTION:传统农历节日（农历九月初九）。\n数据来源：
+ 香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n
+ 原文：https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T2030c.txt
+CATEGORIES:传统节日
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

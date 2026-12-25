@@ -1,0 +1,71 @@
+name: Check Official State Council Holiday Notice
+
+on:
+  schedule:
+    # Weekly on Mondays at 02:00 UTC during Oct–Dec (annual State Council release window)
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+    inputs:
+      target_year:
+        description: "Year to probe on www.gov.cn (default: next calendar year)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Probe www.gov.cn for next year's State Council notice
+        id: probe
+        env:
+          INPUT_YEAR: ${{ github.event.inputs.target_year }}
+        run: |
+          MONTH=$(date -u +%m)
+          if [ -z "$INPUT_YEAR" ] && [ "$MONTH" -lt 10 ]; then
+            echo "Outside Oct-Dec State Council release window; skipping scheduled probe."
+            exit 0
+          fi
+          TARGET_YEAR="${INPUT_YEAR:-$(( $(date -u +%Y) + 1 ))}"
+          echo "target_year=$TARGET_YEAR" >> "$GITHUB_OUTPUT"
+          set +e
+          OUT=$(python3 scripts/fetch_gov_cn.py --probe-year "$TARGET_YEAR")
+          CODE=$?
+          set -e
+          echo "$OUT"
+          if [ "$CODE" -eq 2 ]; then
+            echo "found=true" >> "$GITHUB_OUTPUT"
+            {
+              echo "payload<<EOF"
+              echo "$OUT"
+              echo "EOF"
+            } >> "$GITHUB_OUTPUT"
+          else
+            echo "found=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Open update issue if a new official notice was published
+        if: steps.probe.outputs.found == 'true'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const year = "${{ steps.probe.outputs.target_year }}";
+            const title = `Add official ${year} State Council holiday schedule`;
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+            });
+            if (issues.some((i) => i.title === title)) return;
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body: `A new State Council holiday notice for **${year}** was detected on \`www.gov.cn\`:\n\n\`\`\`json\n${{ toJSON(steps.probe.outputs.payload) }}\n\`\`\`\n\nAdd \`data/statutory/${year}.json\`, verify with \`python3 scripts/fetch_gov_cn.py --verify\`, and rebuild with \`python3 scripts/build.py\`.`,
+            });
