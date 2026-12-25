@@ -4,8 +4,8 @@ PRODID:-//Shane Chang//cn-calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:中国调休补班（班）
-X-WR-CALDESC:Makeup workdays only — ideal for red workday alert color-cod
- ing.
+X-WR-CALDESC:Makeup workdays only — ideal for distinct workday alert colo
+ r-coding.
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT

@@ -464,20 +464,21 @@ def build_all() -> dict[str, Any]:
                 )
             )
 
-    # Unified zero-duplication feed (`all.ics`):
+    # Deduplicated almanac layer (`almanac.ics`) + unified feed (`all.ics`):
     # - Keep all statutory rest spans and makeup workdays.
     # - Keep single-day anchors inside long statutory holidays: 除夕, 春节（初一）, 清明（节气）.
     # - Strictly deduplicate 端午节 & 中秋节 whenever covered by a statutory holiday on that date.
     # - 冬至 appears strictly once under 24 Solar Terms.
-    unified_events: list[CalendarEvent] = list(holidays_events)
+    # - Disjoint union invariant: rest.ics ⊔ work.ics ⊔ almanac.ics == all.ics.
+    almanac_events: list[CalendarEvent] = []
     for fev in festival_events:
         if fev.summary in ("端午节", "中秋节") and fev.start in statutory_rest_dates:
             continue
-        unified_events.append(fev)
+        almanac_events.append(fev)
 
     for sev in solar_term_events:
         if sev.summary == "清明" and sev.start in statutory_rest_dates:
-            unified_events.append(
+            almanac_events.append(
                 CalendarEvent(
                     uid=sev.uid,
                     summary="清明（节气）",
@@ -492,7 +493,9 @@ def build_all() -> dict[str, Any]:
                 )
             )
         else:
-            unified_events.append(sev)
+            almanac_events.append(sev)
+
+    unified_events: list[CalendarEvent] = list(holidays_events) + almanac_events
 
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
     feeds_spec = [
@@ -521,8 +524,15 @@ def build_all() -> dict[str, Any]:
             "work.ics",
             "Makeup Workdays Only",
             "中国调休补班（班）",
-            "Makeup workdays only — ideal for red workday alert color-coding.",
+            "Makeup workdays only — ideal for distinct workday alert color-coding.",
             work_events,
+        ),
+        (
+            "almanac.ics",
+            "Lunar & Solar Terms (Deduplicated)",
+            "中国传统农历与节气",
+            "Deduplicated companion to rest.ics + work.ics: lunar festivals and 24 solar terms with zero statutory overlap.",
+            almanac_events,
         ),
         (
             "festivals.ics",
@@ -795,7 +805,7 @@ def render_landing_html(manifest: dict[str, Any]) -> str:
     <section class="section" id="feeds">
       <div class="section-head">
         <h2>Subscription Feeds</h2>
-        <p class="section-note">Subscribe to <code>all.ics</code> for one zero-duplication layer, or subscribe to modular feeds separately for custom calendar colors.</p>
+        <p class="section-note">Subscribe to <code>all.ics</code> for one zero-duplication layer, or combine <code>rest.ics</code> + <code>work.ics</code> + <code>almanac.ics</code> for separate color coding with zero overlap.</p>
       </div>
       <div class="table-wrap">
         <table class="feeds-table">

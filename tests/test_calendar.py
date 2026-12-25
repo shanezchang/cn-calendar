@@ -154,6 +154,21 @@ class TestCnCalendar(unittest.TestCase):
         self.assertEqual(total, len(all_evs))
         self.assertEqual(data["astronomical_years"], list(range(2025, 2036)))
 
+    def test_three_layer_split_is_exact_disjoint_partition_of_all_ics(self) -> None:
+        def sigs(name: str) -> set[tuple[str, str, str, str]]:
+            evs = parse_ics_events((build.DOCS_DIR / name).read_bytes())
+            return {(e["UID"], e["DTSTART;VALUE=DATE"], e["DTEND;VALUE=DATE"], e["SUMMARY"]) for e in evs}
+
+        all_set = sigs("all.ics")
+        rest_set = sigs("rest.ics")
+        work_set = sigs("work.ics")
+        almanac_set = sigs("almanac.ics")
+
+        self.assertTrue(rest_set.isdisjoint(work_set))
+        self.assertTrue(rest_set.isdisjoint(almanac_set))
+        self.assertTrue(work_set.isdisjoint(almanac_set))
+        self.assertEqual(rest_set | work_set | almanac_set, all_set)
+
 
 if __name__ == "__main__":
     unittest.main()

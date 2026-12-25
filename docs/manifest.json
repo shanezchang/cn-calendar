@@ -77,8 +77,17 @@
       "webcal_url": "webcal://shanezchang.github.io/cn-calendar/work.ics",
       "label": "Makeup Workdays Only",
       "cal_name": "中国调休补班（班）",
-      "description": "Makeup workdays only — ideal for red workday alert color-coding.",
+      "description": "Makeup workdays only — ideal for distinct workday alert color-coding.",
       "event_count": 16
+    },
+    {
+      "file": "almanac.ics",
+      "url": "https://shanezchang.github.io/cn-calendar/almanac.ics",
+      "webcal_url": "webcal://shanezchang.github.io/cn-calendar/almanac.ics",
+      "label": "Lunar & Solar Terms (Deduplicated)",
+      "cal_name": "中国传统农历与节气",
+      "description": "Deduplicated companion to rest.ics + work.ics: lunar festivals and 24 solar terms with zero statutory overlap.",
+      "event_count": 357
     },
     {
       "file": "festivals.ics",

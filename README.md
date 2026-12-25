@@ -41,14 +41,15 @@ Most public Chinese holiday `.ics` feeds either rely on unverified third-party m
 
 ## Subscription Feeds
 
-Subscribe to **`all.ics`** for one clean zero-duplication calendar, or subscribe to modular feeds separately if you prefer distinct colors for rest days (`rest.ics`) and makeup workdays (`work.ics`):
+Subscribe to **`all.ics`** for one clean zero-duplication calendar, or combine **`rest.ics` + `work.ics` + `almanac.ics`** for three-color separation (exact disjoint partition of `all.ics`, zero overlap):
 
 | Feed | Calendar Name | Coverage | Events | ICS URL |
 |---|---|---|---:|---|
 | **Unified (Recommended)** | `中国日历（节假日·农历·节气）` | Statutory + Lunar + 24 Solar Terms (deduplicated) | 393 | `https://shanezchang.github.io/cn-calendar/all.ics` |
 | **Statutory & Workdays** | `中国法定节假日与调休` | State Council rest spans (`休`) + workdays (`班`) | 36 | `https://shanezchang.github.io/cn-calendar/holidays.ics` |
 | **Statutory Holidays Only** | `中国法定节假日（休）` | Rest spans only (green color-coding) | 20 | `https://shanezchang.github.io/cn-calendar/rest.ics` |
-| **Makeup Workdays Only** | `中国调休补班（班）` | Makeup workdays only (red alert color-coding) | 16 | `https://shanezchang.github.io/cn-calendar/work.ics` |
+| **Makeup Workdays Only** | `中国调休补班（班）` | Makeup workdays only (alert color-coding) | 16 | `https://shanezchang.github.io/cn-calendar/work.ics` |
+| **Lunar & Solar (Deduplicated)** | `中国传统农历与节气` | Deduplicated companion to `rest.ics` + `work.ics` | 357 | `https://shanezchang.github.io/cn-calendar/almanac.ics` |
 | **Traditional Lunar Festivals** | `中国传统农历节日` | 9 canonical festivals, leap months excluded | 99 | `https://shanezchang.github.io/cn-calendar/festivals.ics` |
 | **24 Solar Terms** | `中国二十四节气` | All 24 solar terms (`2025–2035`) | 264 | `https://shanezchang.github.io/cn-calendar/solar-terms.ics` |
 
@@ -89,7 +90,7 @@ python scripts/fetch_gov_cn.py --verify
 # Check whether www.gov.cn has published next year's State Council holiday notice
 python scripts/fetch_gov_cn.py --probe-year 2028
 
-# Build all 6 ICS feeds, events.json, manifest.json, and docs/index.html
+# Build all 7 ICS feeds, events.json, manifest.json, and docs/index.html
 python scripts/build.py
 
 # Run strict RFC 5545, astronomical, and zero-duplication tests
