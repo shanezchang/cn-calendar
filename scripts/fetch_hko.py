@@ -35,7 +35,7 @@ def fetch_year(year: int, force: bool = False) -> Path:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Fetch official Hong Kong Observatory calendar tables.")
     parser.add_argument("--start", type=int, default=2025)
-    parser.add_argument("--end", type=int, default=2030)
+    parser.add_argument("--end", type=int, default=2035)
     parser.add_argument("--force", action="store_true")
     args = parser.parse_args(argv)
 

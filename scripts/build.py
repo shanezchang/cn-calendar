@@ -1,4 +1,4 @@
-"""Deterministic RFC 5545 ICS builder for cn-calendar.
+"""Deterministic RFC 5545 ICS, JSON, and static landing-page builder for cn-calendar.
 
 Official primary sources:
 1. State Council of the PRC (www.gov.cn) annual public holiday notices -> data/statutory/*.json
@@ -12,6 +12,7 @@ import html
 import json
 import re
 import sys
+import urllib.parse
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -20,7 +21,9 @@ ROOT = Path(__file__).resolve().parent.parent
 STATUTORY_DIR = ROOT / "data" / "statutory"
 HKO_DIR = ROOT / "data" / "hko"
 DOCS_DIR = ROOT / "docs"
-PAGES_BASE_URL = "https://shanezchang.github.io/cn-calendar"
+PAGES_HOST = "shanezchang.github.io"
+PAGES_BASE_URL = f"https://{PAGES_HOST}/cn-calendar"
+WEBCAL_BASE_URL = f"webcal://{PAGES_HOST}/cn-calendar"
 PROD_ID = "-//Shane Chang//cn-calendar//EN"
 
 TRAD_TO_SIMP_TERM: dict[str, str] = {
@@ -131,7 +134,6 @@ LUNAR_DAY_MAP: dict[str, int] = {
 }
 
 # Canonical non-solar-term traditional lunar festivals (冬至 belongs strictly to 24 Solar Terms).
-# Format: (month, day) -> (slug, display_name, lunar_label)
 FIXED_LUNAR_FESTIVALS: dict[tuple[int, int], tuple[str, str, str]] = {
     (1, 1): ("spring-day1", "春节（初一）", "农历正月初一"),
     (1, 15): ("lantern", "元宵节", "农历正月十五"),
@@ -163,6 +165,9 @@ class CalendarEvent:
     description: str
     categories: str
     dtstamp: str
+    url: str
+    layer: str  # "rest" | "work" | "festival" | "solar-term"
+    citation: str
 
 
 def _parse_hko_line(line: str) -> tuple[dt.date, str, str | None] | None:
@@ -196,7 +201,6 @@ def load_hko_days() -> list[HkoDay]:
 
     raw_rows.sort(key=lambda r: r[0])
 
-    # Determine the lunar month for the very first row by looking ahead to the first month header.
     first_month: int | None = None
     for _, ltok, _ in raw_rows:
         clean = ltok.lstrip("閏闰")
@@ -267,13 +271,11 @@ def _fold_ics_line(line: str, max_octets: int = 75) -> str:
 
     chunks: list[str] = []
     current = ""
-    limit = max_octets
     for ch in line:
         ch_bytes = len(ch.encode("utf-8"))
-        if len(current.encode("utf-8")) + ch_bytes > limit:
+        if len(current.encode("utf-8")) + ch_bytes > max_octets:
             chunks.append(current)
             current = " " + ch
-            limit = max_octets
         else:
             current += ch
     if current:
@@ -314,7 +316,9 @@ def render_ics(cal_name: str, cal_desc: str, events: list[CalendarEvent]) -> str
                 f"DTEND;VALUE=DATE:{ev.end_exclusive.strftime('%Y%m%d')}",
                 f"SUMMARY:{_escape_ics_text(ev.summary)}",
                 f"DESCRIPTION:{_escape_ics_text(ev.description)}",
+                f"URL:{ev.url}",
                 f"CATEGORIES:{_escape_ics_text(ev.categories)}",
+                "SEQUENCE:0",
                 "STATUS:CONFIRMED",
                 "TRANSP:TRANSPARENT",
                 "END:VEVENT",
@@ -356,7 +360,6 @@ def build_all() -> dict[str, Any]:
             start = dt.date.fromisoformat(h["start"])
             end_inc = dt.date.fromisoformat(h["end"])
             end_exc = end_inc + dt.timedelta(days=1)
-            span_days = (end_inc - start).days + 1
             desc = f"{h['note']}\n依据：国务院办公厅 {doc_no}\n原文：{src_url}"
 
             rest_events.append(
@@ -368,6 +371,9 @@ def build_all() -> dict[str, Any]:
                     description=desc,
                     categories="法定节假日",
                     dtstamp=stamp,
+                    url=src_url,
+                    layer="rest",
+                    citation=doc_no,
                 )
             )
             cur = start
@@ -387,25 +393,25 @@ def build_all() -> dict[str, Any]:
                         description=w_desc,
                         categories="调休补班",
                         dtstamp=stamp,
+                        url=src_url,
+                        layer="work",
+                        citation=doc_no,
                     )
                 )
 
     holidays_events = rest_events + work_events
 
-    # Build standalone Traditional Lunar Festivals & 24 Solar Terms from official HKO tables.
     festival_events: list[CalendarEvent] = []
     solar_term_events: list[CalendarEvent] = []
-
-    hko_stamp = "20260101T000000Z"
     day_by_date = {d.gregorian: d for d in hko_days}
 
     for d in hko_days:
         y = d.gregorian.year
         hko_url = f"https://www.hko.gov.hk/tc/gts/time/calendar/text/files/T{y}c.txt"
+        hko_stamp = f"{y}0101T000000Z"
 
         if not d.is_leap and (d.lunar_month, d.lunar_day) in FIXED_LUNAR_FESTIVALS:
             slug, name, llabel = FIXED_LUNAR_FESTIVALS[(d.lunar_month, d.lunar_day)]
-            # Automatically emit 除夕 on the exact day before 正月初一 (handles 29-day and 30-day 腊月).
             if (d.lunar_month, d.lunar_day) == (1, 1):
                 eve = d.gregorian - dt.timedelta(days=1)
                 eve_info = day_by_date.get(eve)
@@ -419,6 +425,9 @@ def build_all() -> dict[str, Any]:
                         description=f"传统农历节日（{eve_lunar}，春节前夜）。\n数据来源：香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n原文：{hko_url}",
                         categories="传统节日",
                         dtstamp=hko_stamp,
+                        url=hko_url,
+                        layer="festival",
+                        citation=eve_lunar,
                     )
                 )
             festival_events.append(
@@ -430,33 +439,39 @@ def build_all() -> dict[str, Any]:
                     description=f"传统农历节日（{llabel}）。\n数据来源：香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n原文：{hko_url}",
                     categories="传统节日",
                     dtstamp=hko_stamp,
+                    url=hko_url,
+                    layer="festival",
+                    citation=llabel,
                 )
             )
 
         if d.solar_term:
             term = d.solar_term
             slug = TERM_SLUGS[term]
+            lunar_txt = _lunar_label(d)
             solar_term_events.append(
                 CalendarEvent(
                     uid=f"cn-cal-term-{y}-{slug}-{d.gregorian.strftime('%Y%m%d')}@shanezchang.github.io",
                     summary=term,
                     start=d.gregorian,
                     end_exclusive=d.gregorian + dt.timedelta(days=1),
-                    description=f"二十四节气 · {term}（{_lunar_label(d)}）。\n数据来源：香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n原文：{hko_url}",
+                    description=f"二十四节气 · {term}（{lunar_txt}）。\n数据来源：香港天文台官方公历农历对照表（东八区 / GB/T 33661）\n原文：{hko_url}",
                     categories="二十四节气",
                     dtstamp=hko_stamp,
+                    url=hko_url,
+                    layer="solar-term",
+                    citation=lunar_txt,
                 )
             )
 
-    # Build unified zero-duplication feed (`all.ics`):
-    # - Keep all statutory holiday bars & makeup workdays.
-    # - Inside long statutory holidays, keep single-day anchors: 除夕, 春节（初一）, 清明（节气）.
+    # Unified zero-duplication feed (`all.ics`):
+    # - Keep all statutory rest spans and makeup workdays.
+    # - Keep single-day anchors inside long statutory holidays: 除夕, 春节（初一）, 清明（节气）.
     # - Strictly deduplicate 端午节 & 中秋节 whenever covered by a statutory holiday on that date.
-    # - 冬至 appears exclusively once under 24 Solar Terms (never duplicated as a festival).
+    # - 冬至 appears strictly once under 24 Solar Terms.
     unified_events: list[CalendarEvent] = list(holidays_events)
     for fev in festival_events:
-        covered_by = statutory_rest_dates.get(fev.start)
-        if fev.summary in ("端午节", "中秋节") and covered_by is not None:
+        if fev.summary in ("端午节", "中秋节") and fev.start in statutory_rest_dates:
             continue
         unified_events.append(fev)
 
@@ -471,6 +486,9 @@ def build_all() -> dict[str, Any]:
                     description=sev.description,
                     categories=sev.categories,
                     dtstamp=sev.dtstamp,
+                    url=sev.url,
+                    layer=sev.layer,
+                    citation=sev.citation,
                 )
             )
         else:
@@ -482,42 +500,42 @@ def build_all() -> dict[str, Any]:
             "all.ics",
             "Unified (Zero-Duplication)",
             "中国日历（节假日·农历·节气）",
-            "China official statutory holidays & makeup workdays (gov.cn), traditional lunar festivals, and 24 solar terms (HKO), deduplicated.",
+            "Statutory holidays, makeup workdays, traditional lunar festivals, and 24 solar terms with zero duplication.",
             unified_events,
         ),
         (
             "holidays.ics",
             "Statutory Holidays & Workdays",
             "中国法定节假日与调休",
-            "China statutory public holidays and makeup workdays from State Council official notices (www.gov.cn).",
+            "State Council statutory public holidays (休) and makeup workdays (班) only.",
             holidays_events,
         ),
         (
             "rest.ics",
             "Statutory Holidays Only",
             "中国法定节假日（休）",
-            "China statutory public holidays only (for color-coded rest calendar).",
+            "Statutory rest spans only — ideal for green color-coding.",
             rest_events,
         ),
         (
             "work.ics",
             "Makeup Workdays Only",
             "中国调休补班（班）",
-            "China statutory makeup workdays only (for color-coded workday alert calendar).",
+            "Makeup workdays only — ideal for red workday alert color-coding.",
             work_events,
         ),
         (
             "festivals.ics",
             "Traditional Lunar Festivals",
             "中国传统农历节日",
-            "Canonical Chinese traditional lunar festivals derived from Hong Kong Observatory tables (UTC+8).",
+            "Nine canonical traditional lunar festivals (leap months excluded).",
             festival_events,
         ),
         (
             "solar-terms.ics",
             "24 Solar Terms",
             "中国二十四节气",
-            "All 24 Chinese solar terms derived from Hong Kong Observatory official astronomical tables (UTC+8).",
+            "All 24 solar terms from Hong Kong Observatory official astronomical tables.",
             solar_term_events,
         ),
     ]
@@ -525,12 +543,12 @@ def build_all() -> dict[str, Any]:
     manifest_feeds: list[dict[str, Any]] = []
     for filename, en_label, cal_name, cal_desc, evs in feeds_spec:
         ics_content = render_ics(cal_name, cal_desc, evs)
-        out_path = DOCS_DIR / filename
-        out_path.write_bytes(ics_content.encode("utf-8"))
+        (DOCS_DIR / filename).write_bytes(ics_content.encode("utf-8"))
         manifest_feeds.append(
             {
                 "file": filename,
                 "url": f"{PAGES_BASE_URL}/{filename}",
+                "webcal_url": f"{WEBCAL_BASE_URL}/{filename}",
                 "label": en_label,
                 "cal_name": cal_name,
                 "description": cal_desc,
@@ -548,6 +566,33 @@ def build_all() -> dict[str, Any]:
         for y in statutory_years
     ]
     hko_years = sorted({d.gregorian.year for d in hko_days})
+
+    # Export structured events.json for the interactive landing-page explorer.
+    events_by_year: dict[str, list[dict[str, Any]]] = {}
+    for ev in sorted(unified_events, key=lambda e: (e.start, e.end_exclusive, e.uid)):
+        end_inc = ev.end_exclusive - dt.timedelta(days=1)
+        span_days = (ev.end_exclusive - ev.start).days
+        events_by_year.setdefault(str(ev.start.year), []).append(
+            {
+                "start": ev.start.isoformat(),
+                "end": end_inc.isoformat(),
+                "days": span_days,
+                "summary": ev.summary,
+                "layer": ev.layer,
+                "citation": ev.citation,
+                "url": ev.url,
+            }
+        )
+
+    events_payload = {
+        "statutory_years": [m["year"] for m in statutory_meta],
+        "astronomical_years": hko_years,
+        "years": events_by_year,
+    }
+    (DOCS_DIR / "events.json").write_text(
+        json.dumps(events_payload, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
 
     manifest = {
         "project": "cn-calendar",
@@ -569,272 +614,248 @@ def build_all() -> dict[str, Any]:
     return manifest
 
 
+def _google_sub_url(webcal_url: str) -> str:
+    return "https://calendar.google.com/calendar/r?cid=" + urllib.parse.quote(webcal_url, safe="")
+
+
 def render_landing_html(manifest: dict[str, Any]) -> str:
     stat_years = manifest["statutory_years"]
     astro_years = manifest["astronomical_years"]
     stat_range = f"{stat_years[0]}–{stat_years[-1]}" if len(stat_years) > 1 else str(stat_years[0])
     astro_range = f"{astro_years[0]}–{astro_years[-1]}"
 
-    rows_html = []
+    primary = manifest["feeds"][0]
+    primary_url = html.escape(primary["url"])
+    primary_webcal = html.escape(primary["webcal_url"])
+    primary_gcal = html.escape(_google_sub_url(primary["webcal_url"]))
+
+    copy_svg = (
+        '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+        'stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        '<path d="M7 7m0 2.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667z"/>'
+        '<path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1"/>'
+        "</svg>"
+    )
+    ext_svg = (
+        '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+        'stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        '<path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6"/>'
+        '<path d="M11 13l9 -9"/><path d="M15 4h5v5"/>'
+        "</svg>"
+    )
+    cal_svg = (
+        '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" '
+        'stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        '<path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z"/>'
+        '<path d="M16 3v4"/><path d="M8 3v4"/><path d="M4 11h16"/>'
+        "</svg>"
+    )
+
+    feed_rows: list[str] = []
     for idx, f in enumerate(manifest["feeds"]):
-        badge = '<span class="badge">Recommended</span>' if idx == 0 else ""
-        url = html.escape(f["url"])
-        rows_html.append(
-            f"""
-        <tr>
-          <td>
-            <div class="feed-title">{html.escape(f['label'])} {badge}</div>
-            <div class="feed-sub">{html.escape(f['cal_name'])}</div>
-          </td>
-          <td class="num">{f['event_count']}</td>
-          <td class="url-cell">
-            <code>{url}</code>
-          </td>
-          <td class="act-cell">
-            <button type="button" class="copy-btn" data-url="{url}">Copy URL</button>
-          </td>
-        </tr>"""
+        f_url = html.escape(f["url"])
+        f_webcal = html.escape(f["webcal_url"])
+        f_gcal = html.escape(_google_sub_url(f["webcal_url"]))
+        pill = '<span class="tag tag-primary">Recommended</span>' if idx == 0 else ""
+        feed_rows.append(
+            f"""          <tr>
+            <td class="feed-meta-cell">
+              <div class="feed-name">{html.escape(f['label'])}{pill}</div>
+              <div class="feed-zh">{html.escape(f['cal_name'])}</div>
+            </td>
+            <td class="num-cell">{f['event_count']}</td>
+            <td class="url-cell"><code>{f_url}</code></td>
+            <td class="actions-cell">
+              <div class="action-group">
+                <button type="button" class="btn btn-sm copy-btn" data-url="{f_url}" aria-label="Copy {html.escape(f['file'])} URL">
+                  {copy_svg}<span class="btn-label">Copy</span>
+                </button>
+                <a class="btn btn-sm" href="{f_gcal}" target="_blank" rel="noopener noreferrer" aria-label="Subscribe {html.escape(f['file'])} in Google Calendar">Google</a>
+                <a class="btn btn-sm" href="{f_webcal}" aria-label="Subscribe {html.escape(f['file'])} in Apple Calendar">Apple</a>
+              </div>
+            </td>
+          </tr>"""
         )
 
-    sources_html = []
+    statutory_items: list[str] = []
     for s in manifest["sources"]["statutory"]:
-        sources_html.append(
-            f'<li><strong>{s["year"]}</strong> · '
+        statutory_items.append(
+            f'          <li><span class="mono-year">{s["year"]}</span>'
             f'<a href="{html.escape(s["source_url"])}" target="_blank" rel="noopener noreferrer">'
-            f'{html.escape(s["document_number"])}</a> (published {html.escape(s["published_date"])})</li>'
+            f'{html.escape(s["document_number"])}</a>'
+            f'<span class="pub-date">Published {html.escape(s["published_date"])}</span></li>'
         )
+
+    year_buttons = "\n".join(
+        f'              <button type="button" class="year-tab" data-year="{y}" aria-pressed="false">{y}</button>'
+        for y in astro_years
+    )
 
     return f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" id="theme-color-meta" content="#f3f2ee">
+  <meta name="description" content="Official-source, zero-duplication Chinese calendar ICS feeds compiled from State Council notices and Hong Kong Observatory astronomical tables.">
   <title>cn-calendar — Official Chinese Calendar ICS Feeds</title>
-  <style>
-    :root {{
-      --bg: #faf9f6;
-      --surface: #ffffff;
-      --ink: #161616;
-      --muted: #5c5a55;
-      --line: #e4e1d8;
-      --accent: #b83227;
-      --accent-soft: #fdf2f0;
-      --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-    }}
-    @media (prefers-color-scheme: dark) {{
-      :root {{
-        --bg: #121211;
-        --surface: #1b1b19;
-        --ink: #f2f0ea;
-        --muted: #a19e95;
-        --line: #2d2c28;
-        --accent: #e06256;
-        --accent-soft: #2c1b19;
-      }}
-    }}
-    * {{ box-sizing: border-box; }}
-    body {{
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: var(--sans);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }}
-    main {{
-      max-width: 920px;
-      margin: 0 auto;
-      padding: 56px 24px 80px;
-    }}
-    header {{
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 24px;
-      margin-bottom: 32px;
-    }}
-    h1 {{
-      margin: 0 0 8px;
-      font-size: 28px;
-      font-weight: 650;
-      letter-spacing: -0.02em;
-    }}
-    .lead {{
-      margin: 0;
-      color: var(--muted);
-      font-size: 15px;
-      max-width: 68ch;
-    }}
-    .meta {{
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-top: 16px;
-      font-size: 13px;
-      color: var(--muted);
-      font-variant-numeric: tabular-nums;
-    }}
-    .meta strong {{ color: var(--ink); }}
-    h2 {{
-      font-size: 15px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      margin: 36px 0 14px;
-    }}
-    .card {{
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      overflow-x: auto;
-    }}
-    table {{
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 14px;
-    }}
-    th, td {{
-      text-align: left;
-      padding: 12px 14px;
-      border-bottom: 1px solid var(--line);
-      vertical-align: middle;
-    }}
-    tr:last-child td {{ border-bottom: none; }}
-    th {{
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      font-weight: 600;
-    }}
-    .num {{
-      font-variant-numeric: tabular-nums;
-      text-align: right;
-      color: var(--muted);
-      white-space: nowrap;
-    }}
-    .feed-title {{ font-weight: 600; }}
-    .feed-sub {{ font-size: 12px; color: var(--muted); margin-top: 2px; }}
-    .badge {{
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 1px 6px;
-      border-radius: 4px;
-      margin-left: 6px;
-      vertical-align: 1px;
-    }}
-    .url-cell code {{
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--muted);
-      word-break: break-all;
-    }}
-    .act-cell {{ text-align: right; white-space: nowrap; }}
-    .copy-btn {{
-      appearance: none;
-      border: 1px solid var(--line);
-      background: var(--surface);
-      color: var(--ink);
-      font-family: var(--sans);
-      font-size: 12px;
-      font-weight: 550;
-      padding: 6px 10px;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: border-color 140ms ease-out, transform 120ms ease-out;
-    }}
-    .copy-btn:hover {{ border-color: var(--ink); }}
-    .copy-btn:active {{ transform: scale(0.97); }}
-    .copy-btn.copied {{ border-color: var(--accent); color: var(--accent); }}
-    ul {{ padding-left: 18px; margin: 0; font-size: 14px; }}
-    li {{ margin-bottom: 6px; }}
-    a {{ color: var(--ink); text-underline-offset: 3px; }}
-    footer {{
-      margin-top: 48px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      font-size: 13px;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }}
-    @media (prefers-reduced-motion: reduce) {{
-      .copy-btn {{ transition: none; }}
-    }}
-  </style>
+  <link rel="preload" href="./fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./fonts/geist-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
 </head>
 <body>
-  <main>
-    <header>
-      <h1>cn-calendar</h1>
-      <p class="lead">
-        RFC 5545 Chinese calendar ICS feeds generated exclusively from primary government and astronomical sources:
-        statutory holidays &amp; makeup workdays, traditional lunar festivals, and 24 solar terms — with zero duplication.
-      </p>
-      <div class="meta">
-        <span>Statutory notices: <strong>{stat_range}</strong> (gov.cn)</span>
-        <span>Lunar &amp; Solar Terms: <strong>{astro_range}</strong> (HKO)</span>
-        <span>Format: <strong>Floating VALUE=DATE</strong> (timezone-agnostic)</span>
-      </div>
-    </header>
-
-    <h2>Subscription Feeds</h2>
-    <div class="card">
-      <table>
-        <thead>
-          <tr>
-            <th>Feed</th>
-            <th class="num">Events</th>
-            <th>ICS URL</th>
-            <th class="act-cell">Action</th>
-          </tr>
-        </thead>
-        <tbody>
-          {"".join(rows_html)}
-        </tbody>
-      </table>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="./" aria-label="cn-calendar home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">cn-calendar</span>
+      </a>
+      <nav class="masthead-nav" aria-label="Primary">
+        <a href="#feeds">Feeds</a>
+        <a href="#provenance">Provenance</a>
+        <a href="https://github.com/shanezchang/cn-calendar" target="_blank" rel="noopener noreferrer">
+          GitHub{ext_svg}
+        </a>
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle Light / Dark theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"/>
+            <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"/>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"/>
+          </svg>
+        </button>
+      </nav>
     </div>
+    <div class="scroll-vernier" aria-hidden="true"></div>
+  </header>
 
-    <h2>How to Subscribe</h2>
-    <ul>
-      <li><strong>Google Calendar</strong>: Settings → Add calendar → <em>From URL</em> → paste the copied <code>.ics</code> URL.</li>
-      <li><strong>Apple Calendar (iOS / macOS)</strong>: New Calendar Subscription → paste URL.</li>
-      <li><strong>Color-coding tip</strong>: Subscribe to <code>rest.ics</code> (green) + <code>work.ics</code> (red) + <code>festivals.ics</code> + <code>solar-terms.ics</code> separately, or subscribe to <code>all.ics</code> for one clean zero-duplication layer.</li>
-    </ul>
+  <main class="sheet">
+    <section class="hero" aria-label="Overview and interactive year explorer">
+      <div class="hero-copy">
+        <h1>Official Chinese calendar feeds, deduplicated.</h1>
+        <p class="lead">
+          State Council statutory holiday notices and Hong Kong Observatory astronomical tables compiled into clean RFC&nbsp;5545 ICS feeds. Floating all-day dates render accurately in any account timezone.
+        </p>
 
-    <h2>Official Data Provenance</h2>
-    <ul>
-      {"".join(sources_html)}
-      <li><strong>Astronomical Tables ({astro_range})</strong> · <a href="https://www.hko.gov.hk/en/gts/time/calendar/index_files/tindex_e.htm" target="_blank" rel="noopener noreferrer">Hong Kong Observatory Gregorian-Lunar Conversion Tables</a> (UTC+8, GB/T 33661 aligned)</li>
-    </ul>
+        <div class="primary-box">
+          <div class="primary-url-row">
+            <code class="primary-url" id="primary-url">{primary_url}</code>
+          </div>
+          <div class="primary-actions">
+            <button type="button" class="btn btn-primary copy-btn" data-url="{primary_url}">
+              {copy_svg}<span class="btn-label">Copy all.ics</span>
+            </button>
+            <a class="btn" href="{primary_gcal}" target="_blank" rel="noopener noreferrer">
+              {cal_svg}<span>Google</span>
+            </a>
+            <a class="btn" href="{primary_webcal}">
+              {cal_svg}<span>Apple</span>
+            </a>
+          </div>
+        </div>
 
-    <footer>
-      <span>Maintained by <a href="https://github.com/shanezchang">Shane Chang</a> · MIT License</span>
-      <span><a href="https://github.com/shanezchang/cn-calendar">Source on GitHub</a> · <a href="manifest.json">manifest.json</a></span>
-    </footer>
+        <dl class="metrics">
+          <div class="metric">
+            <dt>Statutory Notices</dt>
+            <dd>{stat_range}</dd>
+          </div>
+          <div class="metric">
+            <dt>Lunar &amp; Solar</dt>
+            <dd>{astro_range}</dd>
+          </div>
+          <div class="metric">
+            <dt>Duplicate Dates</dt>
+            <dd>0</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="explorer" aria-label="Interactive year ledger">
+        <div class="explorer-head">
+          <div class="year-strip" role="group" aria-label="Select year">
+{year_buttons}
+          </div>
+          <div class="layer-strip" role="group" aria-label="Filter event layers">
+            <button type="button" class="layer-pill" data-layer="all" aria-pressed="true">All <span class="pill-count" data-count="all">0</span></button>
+            <button type="button" class="layer-pill" data-layer="rest" aria-pressed="false"><span class="dot dot-rest" aria-hidden="true"></span>休 <span class="pill-count" data-count="rest">0</span></button>
+            <button type="button" class="layer-pill" data-layer="work" aria-pressed="false"><span class="dot dot-work" aria-hidden="true"></span>班 <span class="pill-count" data-count="work">0</span></button>
+            <button type="button" class="layer-pill" data-layer="festival" aria-pressed="false"><span class="dot dot-festival" aria-hidden="true"></span>农历 <span class="pill-count" data-count="festival">0</span></button>
+            <button type="button" class="layer-pill" data-layer="solar-term" aria-pressed="false"><span class="dot dot-solar" aria-hidden="true"></span>节气 <span class="pill-count" data-count="solar-term">0</span></button>
+          </div>
+        </div>
+        <div class="explorer-notice" id="explorer-notice" hidden></div>
+        <div class="explorer-body" id="explorer-list" aria-live="polite">
+          <div class="explorer-loading">Loading official schedule…</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="feeds">
+      <div class="section-head">
+        <h2>Subscription Feeds</h2>
+        <p class="section-note">Subscribe to <code>all.ics</code> for one zero-duplication layer, or subscribe to modular feeds separately for custom calendar colors.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="feeds-table">
+          <thead>
+            <tr>
+              <th>Feed</th>
+              <th class="num-col">Events</th>
+              <th>Subscription URL</th>
+              <th class="actions-col">Subscribe</th>
+            </tr>
+          </thead>
+          <tbody>
+{chr(10).join(feed_rows)}
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="provenance">
+      <div class="section-head">
+        <h2>Deduplication &amp; Official Sources</h2>
+        <p class="section-note">Every event traces verbatim to a published State Council notice or Hong Kong Observatory conversion table.</p>
+      </div>
+      <div class="ledger-grid">
+        <div class="ledger-card">
+          <h3>Zero-Duplication Contract</h3>
+          <ul class="spec-list">
+            <li><strong>Spanning holiday bars</strong> — multi-day statutory breaks render as one bar (e.g., 9-day <code>春节（休）</code>) with strictly exclusive <code>DTEND</code>.</li>
+            <li><strong>Long-holiday anchors</strong> — single-day markers stay visible for <code>除夕</code>, <code>春节（初一）</code>, and <code>清明（节气）</code>.</li>
+            <li><strong>Strict deduplication</strong> — <code>端午节</code> and <code>中秋节</code> never duplicate statutory rest days; <code>冬至</code> appears once under 24 solar terms; leap lunar months are excluded.</li>
+            <li><strong>Timezone-agnostic</strong> — floating <code>VALUE=DATE</code> with <code>TRANSP:TRANSPARENT</code> and no forced <code>X-WR-TIMEZONE</code> header.</li>
+          </ul>
+        </div>
+        <div class="ledger-card">
+          <h3>Primary Official Provenance</h3>
+          <ul class="source-list">
+{chr(10).join(statutory_items)}
+            <li>
+              <span class="mono-year">{astro_range}</span>
+              <a href="https://www.hko.gov.hk/en/gts/time/calendar/index_files/tindex_e.htm" target="_blank" rel="noopener noreferrer">Hong Kong Observatory Tables</a>
+              <span class="pub-date">UTC+8 / GB/T&nbsp;33661 aligned</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </main>
-  <script>
-    document.querySelectorAll('.copy-btn').forEach((btn) => {{
-      btn.addEventListener('click', async () => {{
-        const url = btn.getAttribute('data-url');
-        try {{
-          await navigator.clipboard.writeText(url);
-          btn.textContent = 'Copied';
-          btn.classList.add('copied');
-          setTimeout(() => {{
-            btn.textContent = 'Copy URL';
-            btn.classList.remove('copied');
-          }}, 1500);
-        }} catch {{
-          window.prompt('Copy ICS URL:', url);
-        }}
-      }});
-    }});
-  </script>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-credit">Maintained by <a href="https://github.com/shanezchang" target="_blank" rel="noopener noreferrer">Shane Chang</a> (MIT License)</span>
+      <span class="footer-links">
+        <a href="./manifest.json">manifest.json</a>
+        <a href="./events.json">events.json</a>
+        <a href="https://github.com/shanezchang/cn-calendar" target="_blank" rel="noopener noreferrer">Source</a>
+      </span>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="live-status" role="status" aria-live="polite"></div>
 </body>
 </html>
 """

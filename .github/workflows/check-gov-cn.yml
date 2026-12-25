@@ -53,9 +53,13 @@ jobs:
       - name: Open update issue if a new official notice was published
         if: steps.probe.outputs.found == 'true'
         uses: actions/github-script@v7
+        env:
+          TARGET_YEAR: ${{ steps.probe.outputs.target_year }}
+          PROBE_PAYLOAD: ${{ steps.probe.outputs.payload }}
         with:
           script: |
-            const year = "${{ steps.probe.outputs.target_year }}";
+            const year = process.env.TARGET_YEAR;
+            const payload = process.env.PROBE_PAYLOAD || "{}";
             const title = `Add official ${year} State Council holiday schedule`;
             const { data: issues } = await github.rest.issues.listForRepo({
               owner: context.repo.owner,
@@ -67,5 +71,13 @@ jobs:
               owner: context.repo.owner,
               repo: context.repo.repo,
               title,
-              body: `A new State Council holiday notice for **${year}** was detected on \`www.gov.cn\`:\n\n\`\`\`json\n${{ toJSON(steps.probe.outputs.payload) }}\n\`\`\`\n\nAdd \`data/statutory/${year}.json\`, verify with \`python3 scripts/fetch_gov_cn.py --verify\`, and rebuild with \`python3 scripts/build.py\`.`,
+              body: [
+                `A new State Council holiday notice for **${year}** was detected on \`www.gov.cn\`:`,
+                "",
+                "```json",
+                payload,
+                "```",
+                "",
+                `Add \`data/statutory/${year}.json\`, verify with \`python3 scripts/fetch_gov_cn.py --verify\`, rebuild with \`python3 scripts/build.py\`, and run \`python3 -m unittest discover -s tests -v\`.`,
+              ].join("\n"),
             });

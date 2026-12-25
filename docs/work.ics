@@ -4,8 +4,8 @@ PRODID:-//Shane Chang//cn-calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:中国调休补班（班）
-X-WR-CALDESC:China statutory makeup workdays only (for color-coded workday 
- alert calendar).
+X-WR-CALDESC:Makeup workdays only — ideal for red workday alert color-cod
+ ing.
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -19,7 +19,9 @@ DESCRIPTION:春节调休补班。\n1月28日（农历除夕、周二）至2
  （周日）、2月8日（周六）上班。\n依据：国务院办公厅 
  国办发明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengc
  eku/202411/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -34,7 +36,9 @@ DESCRIPTION:春节调休补班。\n1月28日（农历除夕、周二）至2
  （周日）、2月8日（周六）上班。\n依据：国务院办公厅 
  国办发明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengc
  eku/202411/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -48,7 +52,9 @@ DESCRIPTION:劳动节调休补班。\n5月1日（周四）至5日（周一
  ）放假调休，共5天。4月27日（周日）上班。\n依据：国
  务院办公厅 国办发明电〔2024〕12号\n原文：https://www.gov.c
  n/zhengce/zhengceku/202411/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -63,7 +69,9 @@ DESCRIPTION:国庆节、中秋节调休补班。\n10月1日（周三）至8
  （周六）上班。\n依据：国务院办公厅 国办发明电〔2024
  〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_698
  6383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -78,7 +86,9 @@ DESCRIPTION:国庆节、中秋节调休补班。\n10月1日（周三）至8
  （周六）上班。\n依据：国务院办公厅 国办发明电〔2024
  〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_698
  6383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -92,7 +102,9 @@ DESCRIPTION:元旦调休补班。\n1月1日（周四）至3日（周六）
  放假调休，共3天。1月4日（周日）上班。\n依据：国务院
  办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
  ce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -107,7 +119,9 @@ DESCRIPTION:春节调休补班。\n2月15日（农历腊月二十八、周
  月14日（周六）、2月28日（周六）上班。\n依据：国务院
  办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
  ce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -122,7 +136,9 @@ DESCRIPTION:春节调休补班。\n2月15日（农历腊月二十八、周
  月14日（周六）、2月28日（周六）上班。\n依据：国务院
  办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zheng
  ce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -136,7 +152,9 @@ DESCRIPTION:劳动节调休补班。\n5月1日（周五）至5日（周二
  ）放假调休，共5天。5月9日（周六）上班。\n依据：国务
  院办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn/zh
  engce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -150,7 +168,9 @@ DESCRIPTION:国庆节调休补班。\n10月1日（周四）至7日（周三
  ）放假调休，共7天。9月20日（周日）、10月10日（周六）
  上班。\n依据：国务院办公厅 国办发明电〔2025〕7号\n原
  文：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -164,7 +184,9 @@ DESCRIPTION:国庆节调休补班。\n10月1日（周四）至7日（周三
  ）放假调休，共7天。9月20日（周日）、10月10日（周六）
  上班。\n依据：国务院办公厅 国办发明电〔2025〕7号\n原
  文：https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -179,7 +201,9 @@ DESCRIPTION:春节调休补班。\n2月5日（农历除夕、周五）至13
  周日）、2月14日（周日）上班。\n依据：国务院办公厅 
  国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengc
  eku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -194,7 +218,9 @@ DESCRIPTION:春节调休补班。\n2月5日（农历除夕、周五）至13
  周日）、2月14日（周日）上班。\n依据：国务院办公厅 
  国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengc
  eku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -208,7 +234,9 @@ DESCRIPTION:劳动节调休补班。\n5月1日（周六）至5日（周三
  ）放假调休，共5天。5月8日（周六）上班。\n依据：国务
  院办公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/z
  hengce/zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -222,7 +250,9 @@ DESCRIPTION:国庆节调休补班。\n10月1日（周五）至7日（周四
  ）放假调休，共7天。9月26日（周日）、10月9日（周六）
  上班。\n依据：国务院办公厅 国办发明电〔2026〕10号\n原
  文：https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -236,7 +266,9 @@ DESCRIPTION:国庆节调休补班。\n10月1日（周五）至7日（周四
  ）放假调休，共7天。9月26日（周日）、10月9日（周六）
  上班。\n依据：国务院办公厅 国办发明电〔2026〕10号\n原
  文：https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:调休补班
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

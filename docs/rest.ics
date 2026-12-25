@@ -4,8 +4,7 @@ PRODID:-//Shane Chang//cn-calendar//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:中国法定节假日（休）
-X-WR-CALDESC:China statutory public holidays only (for color-coded rest cal
- endar).
+X-WR-CALDESC:Statutory rest spans only — ideal for green color-coding.
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
@@ -17,7 +16,9 @@ SUMMARY:元旦（休）
 DESCRIPTION:1月1日（周三）放假1天，不调休。\n依据：国务
  院办公厅 国办发明电〔2024〕12号\n原文：https://www.gov.cn/z
  hengce/zhengceku/202411/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -32,7 +33,9 @@ DESCRIPTION:1月28日（农历除夕、周二）至2月4日（农历正月
  日（周六）上班。\n依据：国务院办公厅 国办发明电〔20
  24〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/202411/content_6
  986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -45,7 +48,9 @@ SUMMARY:清明节（休）
 DESCRIPTION:4月4日（周五）至6日（周日）放假，共3天。\n依
  据：国务院办公厅 国办发明电〔2024〕12号\n原文：https://
  www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -59,7 +64,9 @@ DESCRIPTION:5月1日（周四）至5日（周一）放假调休，共5天
  。4月27日（周日）上班。\n依据：国务院办公厅 国办发
  明电〔2024〕12号\n原文：https://www.gov.cn/zhengce/zhengceku/20241
  1/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -72,7 +79,9 @@ SUMMARY:端午节（休）
 DESCRIPTION:5月31日（周六）至6月2日（周一）放假，共3天。
  \n依据：国务院办公厅 国办发明电〔2024〕12号\n原文：htt
  ps://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -86,7 +95,9 @@ DESCRIPTION:10月1日（周三）至8日（周三）放假调休，共8天
  。9月28日（周日）、10月11日（周六）上班。\n依据：国
  务院办公厅 国办发明电〔2024〕12号\n原文：https://www.gov.c
  n/zhengce/zhengceku/202411/content_6986383.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202411/content_6986383.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -100,7 +111,9 @@ DESCRIPTION:1月1日（周四）至3日（周六）放假调休，共3天
  。1月4日（周日）上班。\n依据：国务院办公厅 国办发明
  电〔2025〕7号\n原文：https://www.gov.cn/zhengce/zhengceku/202511/co
  ntent_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -115,7 +128,9 @@ DESCRIPTION:2月15日（农历腊月二十八、周日）至23日（农历
  月28日（周六）上班。\n依据：国务院办公厅 国办发明电
  〔2025〕7号\n原文：https://www.gov.cn/zhengce/zhengceku/202511/conte
  nt_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -128,7 +143,9 @@ SUMMARY:清明节（休）
 DESCRIPTION:4月4日（周六）至6日（周一）放假，共3天。\n依
  据：国务院办公厅 国办发明电〔2025〕7号\n原文：https://w
  ww.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -142,7 +159,9 @@ DESCRIPTION:5月1日（周五）至5日（周二）放假调休，共5天
  。5月9日（周六）上班。\n依据：国务院办公厅 国办发明
  电〔2025〕7号\n原文：https://www.gov.cn/zhengce/zhengceku/202511/co
  ntent_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -155,7 +174,9 @@ SUMMARY:端午节（休）
 DESCRIPTION:6月19日（周五）至21日（周日）放假，共3天。\n
  依据：国务院办公厅 国办发明电〔2025〕7号\n原文：https:
  //www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -168,7 +189,9 @@ SUMMARY:中秋节（休）
 DESCRIPTION:9月25日（周五）至27日（周日）放假，共3天。\n
  依据：国务院办公厅 国办发明电〔2025〕7号\n原文：https:
  //www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -182,7 +205,9 @@ DESCRIPTION:10月1日（周四）至7日（周三）放假调休，共7天
  。9月20日（周日）、10月10日（周六）上班。\n依据：国
  务院办公厅 国办发明电〔2025〕7号\n原文：https://www.gov.cn
  /zhengce/zhengceku/202511/content_7047091.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202511/content_7047091.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -195,7 +220,9 @@ SUMMARY:元旦（休）
 DESCRIPTION:1月1日（周五）至3日（周日）放假，共3天。\n依
  据：国务院办公厅 国办发明电〔2026〕10号\n原文：https://
  www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -210,7 +237,9 @@ DESCRIPTION:2月5日（农历除夕、周五）至13日（农历正月初
  （周日）上班。\n依据：国务院办公厅 国办发明电〔2026
  〕10号\n原文：https://www.gov.cn/zhengce/zhengceku/202611/content_708
  5102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -223,7 +252,9 @@ SUMMARY:清明节（休）
 DESCRIPTION:4月3日（周六）至5日（周一）放假，共3天。\n依
  据：国务院办公厅 国办发明电〔2026〕10号\n原文：https://
  www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -237,7 +268,9 @@ DESCRIPTION:5月1日（周六）至5日（周三）放假调休，共5天
  。5月8日（周六）上班。\n依据：国务院办公厅 国办发明
  电〔2026〕10号\n原文：https://www.gov.cn/zhengce/zhengceku/202611/c
  ontent_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -250,7 +283,9 @@ SUMMARY:端午节（休）
 DESCRIPTION:6月9日（周三）放假，共1天。\n依据：国务院办
  公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce
  /zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -263,7 +298,9 @@ SUMMARY:中秋节（休）
 DESCRIPTION:9月15日（周三）放假，共1天。\n依据：国务院办
  公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/zhengce
  /zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -277,7 +314,9 @@ DESCRIPTION:10月1日（周五）至7日（周四）放假调休，共7天
  。9月26日（周日）、10月9日（周六）上班。\n依据：国务
  院办公厅 国办发明电〔2026〕10号\n原文：https://www.gov.cn/z
  hengce/zhengceku/202611/content_7085102.htm
+URL:https://www.gov.cn/zhengce/zhengceku/202611/content_7085102.htm
 CATEGORIES:法定节假日
+SEQUENCE:0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
